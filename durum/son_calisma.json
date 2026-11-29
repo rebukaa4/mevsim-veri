@@ -1,6 +1,6 @@
 {
- "calisma_zamani": "2026-11-28T16:03:12+03:00",
- "bugun": "2026-11-28",
+ "calisma_zamani": "2026-11-29T15:25:16+03:00",
+ "bugun": "2026-11-29",
  "kuru": false,
  "kaynaklar": {
   "izmir_sebze_meyve": {
@@ -8,33 +8,21 @@
    "durum": "basarili",
    "istekler": [
     {
-     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-11-28",
+     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-11-29",
      "http": 204,
      "bayt": 0,
      "satir": 0
     },
     {
-     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-11-27",
-     "http": 200,
-     "bayt": 18383,
-     "satir": 86
-    },
-    {
-     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-11-26",
-     "http": 200,
-     "bayt": 18383,
-     "satir": 86
-    },
-    {
-     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-11-25",
-     "http": 200,
-     "bayt": 18383,
-     "satir": 86
+     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-11-28",
+     "http": 204,
+     "bayt": 0,
+     "satir": 0
     }
    ],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-11-28T16:03:12+03:00",
+   "son_basarili": "2026-11-29T15:25:16+03:00",
    "eslesmeyen": []
   },
   "izmir_balik": {
@@ -42,33 +30,21 @@
    "durum": "basarili",
    "istekler": [
     {
+     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/balik/2026-11-29",
+     "http": 204,
+     "bayt": 0,
+     "satir": 0
+    },
+    {
      "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/balik/2026-11-28",
      "http": 204,
      "bayt": 0,
      "satir": 0
-    },
-    {
-     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/balik/2026-11-27",
-     "http": 204,
-     "bayt": 0,
-     "satir": 0
-    },
-    {
-     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/balik/2026-11-26",
-     "http": 200,
-     "bayt": 14751,
-     "satir": 67
-    },
-    {
-     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/balik/2026-11-25",
-     "http": 200,
-     "bayt": 13727,
-     "satir": 62
     }
    ],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-11-28T16:03:12+03:00",
+   "son_basarili": "2026-11-29T15:25:16+03:00",
    "eslesmeyen": []
   },
   "hks": {
@@ -80,12 +56,12 @@
      "http": 200,
      "bayt": 64581,
      "satir": 10,
-     "veri_tarihi": "2026-11-27"
+     "veri_tarihi": "2026-11-28"
     }
    ],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-11-28T16:03:12+03:00",
+   "son_basarili": "2026-11-29T15:25:16+03:00",
    "eslesmeyen": []
   },
   "konya": {
@@ -102,7 +78,7 @@
    ],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-11-28T16:03:12+03:00",
+   "son_basarili": "2026-11-29T15:25:16+03:00",
    "eslesmeyen": []
   },
   "resmi_gazete": {
@@ -110,27 +86,15 @@
    "durum": "basarili",
    "istekler": [
     {
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128.htm",
+     "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261129.htm",
      "http": 200,
-     "bayt": 19468,
-     "satir": 26
-    },
-    {
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127.htm",
-     "http": 200,
-     "bayt": 22495,
-     "satir": 31
-    },
-    {
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261126.htm",
-     "http": 200,
-     "bayt": 12741,
-     "satir": 16
+     "bayt": 6905,
+     "satir": 5
     }
    ],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-11-28T16:03:12+03:00"
+   "son_basarili": "2026-11-29T15:25:16+03:00"
   }
  },
  "eslesmeyen_adlar": {},
@@ -142,6 +106,6 @@
   "suresi_doldu": [],
   "hata": []
  },
- "son_basarili_calisma": "2026-11-28T16:03:12+03:00",
- "onceki_basarili_calisma": null
+ "son_basarili_calisma": "2026-11-29T15:25:16+03:00",
+ "onceki_basarili_calisma": "2026-11-28T16:03:12+03:00"
 }
