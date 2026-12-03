@@ -1,1 +1,46 @@
-{}
+{
+ "borulce_uzadi_ege_2026": {
+  "not": {
+   "id": "borulce_uzadi_ege_2026",
+   "urun_id": "borulce",
+   "kapsam_turu": "bolge",
+   "kapsam_id": "ege",
+   "sinyal_turu": "hal",
+   "baslik": "Börülce (taze) takvim bittikten sonra da İzmir halinde",
+   "metin": "Takvimde Ege'deki pazarda yoğun bulunma dönemi 15 Kasım tarihinde bitti, ama börülce (taze) son 21 günde 4 pazar gününde İzmir halinde listelendi. Bu, sezonun uzadığını göstermez: ürün depodan, seradan ya da başka bölgeden gelmiş olabilir.",
+   "gecerlilik_bas": "2026-12-03",
+   "gecerlilik_bit": "2027-02-01",
+   "kaynak_adi": "İzmir Büyükşehir Belediyesi Açık Veri Portalı, sebze ve meyve hal bülteni (CC BY 4.0)",
+   "kaynak_link": "https://acikveri.bizizmir.com/dataset/sebze-ve-meyve-hal-fiyatlari",
+   "onay_tarihi": "2026-12-03",
+   "bildirimde_goster": false
+  },
+  "yol": "kaynak/notlar/2026/borulce_uzadi_ege_2026.json",
+  "kural": "uzadi",
+  "urun_id": "borulce",
+  "ilk_gorulme": "2026-12-03",
+  "govde": "**Kural:** Takvim bitti ama halde bol · **Kaynak:** İzmir hali (sebze-meyve) · **Öneri kimliği:** `borulce_uzadi_ege_2026`\n\n## Ne görüldü\n- 13 Kasım 2026 – 3 Aralık 2026 arasında halin liste yayımladığı **4 pazar gününün 4'ünde** ürün listelendi (ilk: 25 Kasım 2026, son: 2 Aralık 2026).\n- Sayılan hal kalemleri: `BORULCE`\n- Hafta sonu ve bayramda boş gelen listeler ile bir önceki günün birebir aynısı olan (taşınmış) listeler sayılmadı. Sera, ithal, kültür ve donuk kalemler ile yılın neredeyse her günü listelenen kalemler 'erken' ve 'uzadı' kurallarında sayılmaz.\n\n## Takvimde ne yazıyor\n- Ege'deki pazarda yoğun bulunma dönemi: **1 Haziran – 15 Kasım** (güven: tahmini; kaynak: İzmir Büyükşehir Belediyesi, sebze-meyve hal fiyatları açık verisi (2019, 2021–2024), https://acikveri.bizizmir.com/dataset/sebze-ve-meyve-hal-fiyatlari)\n- Toplayıcı bu takvimi **değiştirmez**; bu PR yalnızca bir \"bu yılın notu\" ekler.\n\n## Bu neden yalnızca bir öneri?\nHal bir toptan piyasadır. Bir ürünün halde erken görünmesi ya da görünmemesi sezonun kaydığını kanıtlamaz: ürün seradan, başka bölgeden, depodan ya da yurt dışından gelebilir; semt pazarına halden geçmeden de ulaşabilir. Bu yüzden not metni yalnızca görüleni anlatır.\n\n## İkinci tanık\n- Konya hali (İç Anadolu, bilgi için): son 14 günün 2 listesinin 0'inde ürün var.\n\n## Eklenen dosya\n`kaynak/notlar/2026/borulce_uzadi_ege_2026.json` — uygulamada ürün kartında \"Bu yılın notu\" olarak görünür; **bildirim göndermez** (`bildirimde_goster: false`).\n```json\n{\n \"id\": \"borulce_uzadi_ege_2026\",\n \"urun_id\": \"borulce\",\n \"kapsam_turu\": \"bolge\",\n \"kapsam_id\": \"ege\",\n \"sinyal_turu\": \"hal\",\n \"baslik\": \"Börülce (taze) takvim bittikten sonra da İzmir halinde\",\n \"metin\": \"Takvimde Ege'deki pazarda yoğun bulunma dönemi 15 Kasım tarihinde bitti, ama börülce (taze) son 21 günde 4 pazar gününde İzmir halinde listelendi. Bu, sezonun uzadığını göstermez: ürün depodan, seradan ya da başka bölgeden gelmiş olabilir.\",\n \"gecerlilik_bas\": \"2026-12-03\",\n \"gecerlilik_bit\": \"2027-02-01\",\n \"kaynak_adi\": \"İzmir Büyükşehir Belediyesi Açık Veri Portalı, sebze ve meyve hal bülteni (CC BY 4.0)\",\n \"kaynak_link\": \"https://acikveri.bizizmir.com/dataset/sebze-ve-meyve-hal-fiyatlari\",\n \"onay_tarihi\": \"2026-12-03\",\n \"bildirimde_goster\": false\n}\n```\n\n## Kaynaklar\n- İzmir Büyükşehir Belediyesi Açık Veri Portalı, sebze ve meyve hal bülteni (CC BY 4.0): https://acikveri.bizizmir.com/dataset/sebze-ve-meyve-hal-fiyatlari\n- Atıf: İzmir Büyükşehir Belediyesi Açık Veri Portalı (acikveri.bizizmir.com), CC BY 4.0 lisansıyla.\n\n## Ne yapmalısın?\n- **Uygun buluyorsan:** \"Merge pull request\" düğmesine bas. Not birkaç dakika içinde uygulamaya gider.\n- **Uygun değilse:** \"Close pull request\" düğmesine bas. Aynı öneri bu sezon yeniden açılmaz.\n- **Hiçbir şey yapmazsan:** öneri bekler; uygulamaya hiçbir şey gitmez.\n- Metni değiştirmek istersen dosyayı bu PR içinde düzenleyebilirsin (\"Files changed\" → kalem simgesi).\n\n## Otomatik kontrol\n@@KONTROL@@\n\n_Bu PR, toplayıcı tarafından kurallara göre açıldı (yapay zekâ kullanılmadı). Birleştirme her zaman insan kararıdır._"
+ },
+ "uzum_uzadi_ege_2026": {
+  "not": {
+   "id": "uzum_uzadi_ege_2026",
+   "urun_id": "uzum",
+   "kapsam_turu": "bolge",
+   "kapsam_id": "ege",
+   "sinyal_turu": "hal",
+   "baslik": "Üzüm takvim bittikten sonra da İzmir halinde",
+   "metin": "Takvimde Ege'deki hasat dönemi 15 Ekim tarihinde bitti, ama üzüm son 21 günde 4 pazar gününde İzmir halinde listelendi. Bu, sezonun uzadığını göstermez: ürün depodan, seradan ya da başka bölgeden gelmiş olabilir.",
+   "gecerlilik_bas": "2026-12-03",
+   "gecerlilik_bit": "2027-02-01",
+   "kaynak_adi": "İzmir Büyükşehir Belediyesi Açık Veri Portalı, sebze ve meyve hal bülteni (CC BY 4.0)",
+   "kaynak_link": "https://acikveri.bizizmir.com/dataset/sebze-ve-meyve-hal-fiyatlari",
+   "onay_tarihi": "2026-12-03",
+   "bildirimde_goster": false
+  },
+  "yol": "kaynak/notlar/2026/uzum_uzadi_ege_2026.json",
+  "kural": "uzadi",
+  "urun_id": "uzum",
+  "ilk_gorulme": "2026-12-03",
+  "govde": "**Kural:** Takvim bitti ama halde bol · **Kaynak:** İzmir hali (sebze-meyve) · **Öneri kimliği:** `uzum_uzadi_ege_2026`\n\n## Ne görüldü\n- 13 Kasım 2026 – 3 Aralık 2026 arasında halin liste yayımladığı **4 pazar gününün 4'ünde** ürün listelendi (ilk: 25 Kasım 2026, son: 2 Aralık 2026).\n- Sayılan hal kalemleri: `UZUM BEYAZ`, `UZUM SIYAH`\n- Hafta sonu ve bayramda boş gelen listeler ile bir önceki günün birebir aynısı olan (taşınmış) listeler sayılmadı. Sera, ithal, kültür ve donuk kalemler ile yılın neredeyse her günü listelenen kalemler 'erken' ve 'uzadı' kurallarında sayılmaz.\n\n## Takvimde ne yazıyor\n- Ege'deki hasat dönemi: **26 Ağustos – 15 Ekim** (güven: akademik; kaynak: Geyikçi 2013. CBÜ Sosyal Bilimler Dergisi 11(3); Muğla İl Tarım ve Orman Müdürlüğü, Tarım Takvimi, https://dergipark.org.tr/tr/download/article-file/45782)\n- Toplayıcı bu takvimi **değiştirmez**; bu PR yalnızca bir \"bu yılın notu\" ekler.\n\n## Bu neden yalnızca bir öneri?\nHal bir toptan piyasadır. Bir ürünün halde erken görünmesi ya da görünmemesi sezonun kaydığını kanıtlamaz: ürün seradan, başka bölgeden, depodan ya da yurt dışından gelebilir; semt pazarına halden geçmeden de ulaşabilir. Bu yüzden not metni yalnızca görüleni anlatır.\n\n## İkinci tanık\n- Konya hali (İç Anadolu, bilgi için): son 14 günün 2 listesinin 2'inde ürün var.\n\n## Eklenen dosya\n`kaynak/notlar/2026/uzum_uzadi_ege_2026.json` — uygulamada ürün kartında \"Bu yılın notu\" olarak görünür; **bildirim göndermez** (`bildirimde_goster: false`).\n```json\n{\n \"id\": \"uzum_uzadi_ege_2026\",\n \"urun_id\": \"uzum\",\n \"kapsam_turu\": \"bolge\",\n \"kapsam_id\": \"ege\",\n \"sinyal_turu\": \"hal\",\n \"baslik\": \"Üzüm takvim bittikten sonra da İzmir halinde\",\n \"metin\": \"Takvimde Ege'deki hasat dönemi 15 Ekim tarihinde bitti, ama üzüm son 21 günde 4 pazar gününde İzmir halinde listelendi. Bu, sezonun uzadığını göstermez: ürün depodan, seradan ya da başka bölgeden gelmiş olabilir.\",\n \"gecerlilik_bas\": \"2026-12-03\",\n \"gecerlilik_bit\": \"2027-02-01\",\n \"kaynak_adi\": \"İzmir Büyükşehir Belediyesi Açık Veri Portalı, sebze ve meyve hal bülteni (CC BY 4.0)\",\n \"kaynak_link\": \"https://acikveri.bizizmir.com/dataset/sebze-ve-meyve-hal-fiyatlari\",\n \"onay_tarihi\": \"2026-12-03\",\n \"bildirimde_goster\": false\n}\n```\n\n## Kaynaklar\n- İzmir Büyükşehir Belediyesi Açık Veri Portalı, sebze ve meyve hal bülteni (CC BY 4.0): https://acikveri.bizizmir.com/dataset/sebze-ve-meyve-hal-fiyatlari\n- Atıf: İzmir Büyükşehir Belediyesi Açık Veri Portalı (acikveri.bizizmir.com), CC BY 4.0 lisansıyla.\n\n## Ne yapmalısın?\n- **Uygun buluyorsan:** \"Merge pull request\" düğmesine bas. Not birkaç dakika içinde uygulamaya gider.\n- **Uygun değilse:** \"Close pull request\" düğmesine bas. Aynı öneri bu sezon yeniden açılmaz.\n- **Hiçbir şey yapmazsan:** öneri bekler; uygulamaya hiçbir şey gitmez.\n- Metni değiştirmek istersen dosyayı bu PR içinde düzenleyebilirsin (\"Files changed\" → kalem simgesi).\n\n## Otomatik kontrol\n@@KONTROL@@\n\n_Bu PR, toplayıcı tarafından kurallara göre açıldı (yapay zekâ kullanılmadı). Birleştirme her zaman insan kararıdır._"
+ }
+}

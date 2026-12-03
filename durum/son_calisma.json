@@ -1,6 +1,6 @@
 {
- "calisma_zamani": "2026-12-02T00:50:57+03:00",
- "bugun": "2026-12-02",
+ "calisma_zamani": "2026-12-03T05:58:02+03:00",
+ "bugun": "2026-12-03",
  "kuru": false,
  "kaynaklar": {
   "izmir_sebze_meyve": {
@@ -8,21 +8,21 @@
    "durum": "basarili",
    "istekler": [
     {
-     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-12-02",
+     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-12-03",
      "http": 204,
      "bayt": 0,
      "satir": 0
     },
     {
-     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-12-01",
+     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-12-02",
      "http": 200,
-     "bayt": 17961,
+     "bayt": 17963,
      "satir": 84
     }
    ],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-12-02T00:50:57+03:00",
+   "son_basarili": "2026-12-03T05:58:02+03:00",
    "eslesmeyen": []
   },
   "izmir_balik": {
@@ -30,30 +30,22 @@
    "durum": "basarili",
    "istekler": [
     {
+     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/balik/2026-12-03",
+     "http": 204,
+     "bayt": 0,
+     "satir": 0
+    },
+    {
      "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/balik/2026-12-02",
      "http": 204,
      "bayt": 0,
      "satir": 0
-    },
-    {
-     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/balik/2026-12-01",
-     "http": 204,
-     "bayt": 0,
-     "satir": 0
-    },
-    {
-     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/balik/2026-11-30",
-     "http": 200,
-     "bayt": 13525,
-     "satir": 61
     }
    ],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-12-02T00:50:57+03:00",
-   "eslesmeyen": [
-    "TURNA (TATLI) #TATLI"
-   ]
+   "son_basarili": "2026-12-03T05:58:02+03:00",
+   "eslesmeyen": []
   },
   "hks": {
    "ad": "Hal Kayıt Sistemi (Ticaret Bakanlığı), yalnızca ilk sayfa",
@@ -62,11 +54,11 @@
     {
      "url": "https://www.hal.gov.tr/Sayfalar/FiyatDetaylari.aspx",
      "http": 200,
-     "bayt": 64506
+     "bayt": 64582
     }
    ],
    "hata": "KaynakHatasi: yapı değişmiş: bülten tarihi bulunamadı",
-   "ardisik_hata": 2,
+   "ardisik_hata": 3,
    "son_basarili": "2026-11-29T15:25:16+03:00"
   },
   "konya": {
@@ -83,7 +75,7 @@
    ],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-12-02T00:50:57+03:00",
+   "son_basarili": "2026-12-03T05:58:02+03:00",
    "eslesmeyen": []
   },
   "resmi_gazete": {
@@ -91,36 +83,29 @@
    "durum": "basarili",
    "istekler": [
     {
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202.htm",
+     "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203.htm",
      "http": 200,
-     "bayt": 10393,
-     "satir": 12
-    },
-    {
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201.htm",
-     "http": 200,
-     "bayt": 12206,
-     "satir": 14
+     "bayt": 20851,
+     "satir": 36
     }
    ],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-12-02T00:50:57+03:00"
+   "son_basarili": "2026-12-03T05:58:02+03:00"
   }
  },
- "eslesmeyen_adlar": {
-  "izmir_balik": [
-   "TURNA (TATLI) #TATLI"
-  ]
- },
+ "eslesmeyen_adlar": {},
  "oneriler": {
   "acilan": [],
   "zaten_var": [],
   "kuru_gosterilen": [],
   "ertelendi": [],
   "suresi_doldu": [],
-  "hata": []
+  "hata": [
+   "borulce_uzadi_ege_2026: gh pr create: pull request create failed: GraphQL: GitHub Actions is not permitted to create or approve pull requests (createPullRequest)",
+   "uzum_uzadi_ege_2026: gh pr create: pull request create failed: GraphQL: GitHub Actions is not permitted to create or approve pull requests (createPullRequest)"
+  ]
  },
- "son_basarili_calisma": "2026-12-02T00:50:57+03:00",
- "onceki_basarili_calisma": "2026-11-30T17:15:27+03:00"
+ "son_basarili_calisma": "2026-12-03T05:58:02+03:00",
+ "onceki_basarili_calisma": "2026-12-02T00:50:57+03:00"
 }
