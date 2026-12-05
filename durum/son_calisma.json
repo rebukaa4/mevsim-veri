@@ -1,12 +1,18 @@
 {
- "calisma_zamani": "2026-12-05T23:55:29+03:00",
- "bugun": "2026-12-05",
+ "calisma_zamani": "2026-12-06T01:05:02+03:00",
+ "bugun": "2026-12-06",
  "kuru": false,
  "kaynaklar": {
   "izmir_sebze_meyve": {
    "ad": "İzmir BB sebze-meyve hali",
    "durum": "basarili",
    "istekler": [
+    {
+     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-12-06",
+     "http": 204,
+     "bayt": 0,
+     "satir": 0
+    },
     {
      "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-12-05",
      "http": 204,
@@ -16,13 +22,19 @@
    ],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-12-05T23:55:29+03:00",
+   "son_basarili": "2026-12-06T01:05:02+03:00",
    "eslesmeyen": []
   },
   "izmir_balik": {
    "ad": "İzmir BB balık hali",
    "durum": "basarili",
    "istekler": [
+    {
+     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/balik/2026-12-06",
+     "http": 204,
+     "bayt": 0,
+     "satir": 0
+    },
     {
      "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/balik/2026-12-05",
      "http": 204,
@@ -32,7 +44,7 @@
    ],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-12-05T23:55:29+03:00",
+   "son_basarili": "2026-12-06T01:05:02+03:00",
    "eslesmeyen": []
   },
   "hks": {
@@ -42,14 +54,14 @@
     {
      "url": "https://www.hal.gov.tr/Sayfalar/FiyatDetaylari.aspx",
      "http": 200,
-     "bayt": 64541,
+     "bayt": 64527,
      "satir": 9,
-     "veri_tarihi": "2026-12-04"
+     "veri_tarihi": "2026-12-05"
     }
    ],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-12-05T23:55:29+03:00",
+   "son_basarili": "2026-12-06T01:05:02+03:00",
    "eslesmeyen": []
   },
   "konya": {
@@ -66,36 +78,37 @@
    ],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-12-05T23:55:29+03:00",
+   "son_basarili": "2026-12-06T01:05:02+03:00",
    "eslesmeyen": []
   },
   "resmi_gazete": {
    "ad": "Resmî Gazete günlük fihrist",
    "durum": "basarili",
-   "istekler": [],
+   "istekler": [
+    {
+     "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261206.htm",
+     "http": 200,
+     "bayt": 6702,
+     "satir": 5
+    }
+   ],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-12-05T23:55:29+03:00"
+   "son_basarili": "2026-12-06T01:05:02+03:00"
   }
  },
  "eslesmeyen_adlar": {},
  "oneriler": {
-  "acilan": [
-   {
-    "id": "borulce_uzadi_ege_2026",
-    "issue": 14
-   },
-   {
-    "id": "uzum_uzadi_ege_2026",
-    "issue": 15
-   }
+  "acilan": [],
+  "zaten_var": [
+   "borulce_uzadi_ege_2026",
+   "uzum_uzadi_ege_2026"
   ],
-  "zaten_var": [],
   "kuru_gosterilen": [],
   "ertelendi": [],
   "suresi_doldu": [],
   "hata": []
  },
- "son_basarili_calisma": "2026-12-05T23:55:29+03:00",
- "onceki_basarili_calisma": "2026-12-05T15:29:20+03:00"
+ "son_basarili_calisma": "2026-12-06T01:05:02+03:00",
+ "onceki_basarili_calisma": "2026-12-05T23:55:29+03:00"
 }
