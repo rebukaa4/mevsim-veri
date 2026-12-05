@@ -143,5 +143,34 @@
     "zeytinyagli_biber_dolmasi",
     "firinda_sebzeli_patates",
     "sebzeli_turlu"
-  ]
+  ],
+  "uretim": {
+    "birim": "ton",
+    "kapsam": "Tüm taze biberler birlikte (sivri, dolmalık, çarliston, kapya, salçalık).",
+    "yillar": [
+      {
+        "yil": 2020,
+        "miktar": 2636905
+      },
+      {
+        "yil": 2021,
+        "miktar": 3091295
+      },
+      {
+        "yil": 2022,
+        "miktar": 3018775
+      },
+      {
+        "yil": 2023,
+        "miktar": 3081010
+      },
+      {
+        "yil": 2024,
+        "miktar": 3428038
+      }
+    ],
+    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 23 Aralık 2025 sürümü)",
+    "kaynak_link": "https://www.fao.org/faostat/en/#data/QCL",
+    "arastirma_tarihi": "2026-12-06"
+  }
 }

@@ -133,5 +133,34 @@
     "cacik",
     "coban_salatasi",
     "misirli_salata"
-  ]
+  ],
+  "uretim": {
+    "birim": "ton",
+    "kapsam": "Sofralık hıyar ve turşuluk kornişon birlikte.",
+    "yillar": [
+      {
+        "yil": 2020,
+        "miktar": 1886239
+      },
+      {
+        "yil": 2021,
+        "miktar": 1890160
+      },
+      {
+        "yil": 2022,
+        "miktar": 1938545
+      },
+      {
+        "yil": 2023,
+        "miktar": 1871712
+      },
+      {
+        "yil": 2024,
+        "miktar": 1742900
+      }
+    ],
+    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 23 Aralık 2025 sürümü)",
+    "kaynak_link": "https://www.fao.org/faostat/en/#data/QCL",
+    "arastirma_tarihi": "2026-12-06"
+  }
 }

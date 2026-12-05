@@ -159,5 +159,34 @@
     "zeytinyagli_bamya",
     "kiymali_bamya",
     "sebzeli_turlu"
-  ]
+  ],
+  "uretim": {
+    "birim": "ton",
+    "kapsam": null,
+    "yillar": [
+      {
+        "yil": 2020,
+        "miktar": 40654
+      },
+      {
+        "yil": 2021,
+        "miktar": 32423
+      },
+      {
+        "yil": 2022,
+        "miktar": 30484
+      },
+      {
+        "yil": 2023,
+        "miktar": 29120
+      },
+      {
+        "yil": 2024,
+        "miktar": 28152
+      }
+    ],
+    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 23 Aralık 2025 sürümü)",
+    "kaynak_link": "https://www.fao.org/faostat/en/#data/QCL",
+    "arastirma_tarihi": "2026-12-06"
+  }
 }

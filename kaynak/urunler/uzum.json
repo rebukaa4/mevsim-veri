@@ -148,5 +148,34 @@
   "tarifler": [
     "meyve_salatasi",
     "uzum_kompostosu"
-  ]
+  ],
+  "uretim": {
+    "birim": "ton",
+    "kapsam": "Sofralık, kurutmalık ve şaraplık üzüm birlikte.",
+    "yillar": [
+      {
+        "yil": 2020,
+        "miktar": 4208908
+      },
+      {
+        "yil": 2021,
+        "miktar": 3670000
+      },
+      {
+        "yil": 2022,
+        "miktar": 4165000
+      },
+      {
+        "yil": 2023,
+        "miktar": 3400000
+      },
+      {
+        "yil": 2024,
+        "miktar": 3468000
+      }
+    ],
+    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 23 Aralık 2025 sürümü)",
+    "kaynak_link": "https://www.fao.org/faostat/en/#data/QCL",
+    "arastirma_tarihi": "2026-12-06"
+  }
 }

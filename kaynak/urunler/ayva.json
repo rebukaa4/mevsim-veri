@@ -137,5 +137,34 @@
   "tarifler": [
     "ayva_tatlisi",
     "ayva_receli"
-  ]
+  ],
+  "uretim": {
+    "birim": "ton",
+    "kapsam": null,
+    "yillar": [
+      {
+        "yil": 2020,
+        "miktar": 189251
+      },
+      {
+        "yil": 2021,
+        "miktar": 192012
+      },
+      {
+        "yil": 2022,
+        "miktar": 197503
+      },
+      {
+        "yil": 2023,
+        "miktar": 192237
+      },
+      {
+        "yil": 2024,
+        "miktar": 203186
+      }
+    ],
+    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 23 Aralık 2025 sürümü)",
+    "kaynak_link": "https://www.fao.org/faostat/en/#data/QCL",
+    "arastirma_tarihi": "2026-12-06"
+  }
 }

@@ -433,6 +433,24 @@ class DerleTesti(unittest.TestCase):
         self.assertEqual(hatalar, [])
         self.assertNotIn("bilinirlik", next(u for u in veri["urunler"] if u["id"] == "ornek_ispanak"))
 
+    # üretim miktarı -----------------------------------------------------------
+    URETIM = {"birim": "ton", "kapsam": None,
+              "yillar": [{"yil": 2022, "miktar": 10}, {"yil": 2023, "miktar": 12}, {"yil": 2024, "miktar": 9}],
+              "kaynak_adi": "Deneme kaynağı", "kaynak_link": "https://example.org/", "arastirma_tarihi": "2026-12-06"}
+
+    def test_uretim_istege_bagli_ve_gecerli_deger_gecer(self):
+        self.urun_degistir("ornek_ispanak", lambda u: u.update(uretim=json.loads(json.dumps(self.URETIM))))
+        veri, hatalar, _ = self.derle()
+        self.assertEqual(hatalar, [])
+        self.assertEqual(next(u for u in veri["urunler"] if u["id"] == "ornek_ispanak")["uretim"]["yillar"][2]["miktar"], 9)
+        self.assertNotIn("uretim", next(u for u in veri["urunler"] if u["id"] == "ornek_hamsi"))
+
+    def test_uretim_yillari_art_arda_olmali(self):
+        bozuk = json.loads(json.dumps(self.URETIM))
+        bozuk["yillar"][1]["yil"] = 2025
+        self.urun_degistir("ornek_ispanak", lambda u: u.update(uretim=bozuk))
+        self.reddedilmeli("art arda")
+
     def test_bilinirlik_aralik_disi(self):
         self.urun_degistir("ornek_hamsi", lambda u: u.update(bilinirlik=6, siralama=1))
         self.reddedilmeli("en fazla 5")

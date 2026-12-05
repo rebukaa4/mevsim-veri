@@ -103,5 +103,34 @@
     "avokado_ezmesi",
     "avokadolu_kahvalti_ekmegi",
     "avokadolu_roka_salatasi"
-  ]
+  ],
+  "uretim": {
+    "birim": "ton",
+    "kapsam": null,
+    "yillar": [
+      {
+        "yil": 2020,
+        "miktar": 5923
+      },
+      {
+        "yil": 2021,
+        "miktar": 9081
+      },
+      {
+        "yil": 2022,
+        "miktar": 40181
+      },
+      {
+        "yil": 2023,
+        "miktar": 38462
+      },
+      {
+        "yil": 2024,
+        "miktar": 64500
+      }
+    ],
+    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 23 Aralık 2025 sürümü)",
+    "kaynak_link": "https://www.fao.org/faostat/en/#data/QCL",
+    "arastirma_tarihi": "2026-12-06"
+  }
 }

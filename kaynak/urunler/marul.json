@@ -150,5 +150,34 @@
   "tarifler": [
     "mevsim_salatasi",
     "kisir"
-  ]
+  ],
+  "uretim": {
+    "birim": "ton",
+    "kapsam": "Tüm marullar ve hindiba birlikte.",
+    "yillar": [
+      {
+        "yil": 2020,
+        "miktar": 520151
+      },
+      {
+        "yil": 2021,
+        "miktar": 540569
+      },
+      {
+        "yil": 2022,
+        "miktar": 561990
+      },
+      {
+        "yil": 2023,
+        "miktar": 577773
+      },
+      {
+        "yil": 2024,
+        "miktar": 602848
+      }
+    ],
+    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 23 Aralık 2025 sürümü)",
+    "kaynak_link": "https://www.fao.org/faostat/en/#data/QCL",
+    "arastirma_tarihi": "2026-12-06"
+  }
 }

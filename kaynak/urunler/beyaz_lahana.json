@@ -172,5 +172,34 @@
   "tarifler": [
     "lahana_salatasi",
     "kapuska"
-  ]
+  ],
+  "uretim": {
+    "birim": "ton",
+    "kapsam": "Tüm baş lahanalar birlikte (beyaz, kırmızı, kara).",
+    "yillar": [
+      {
+        "yil": 2020,
+        "miktar": 851648
+      },
+      {
+        "yil": 2021,
+        "miktar": 860123
+      },
+      {
+        "yil": 2022,
+        "miktar": 964296
+      },
+      {
+        "yil": 2023,
+        "miktar": 988111
+      },
+      {
+        "yil": 2024,
+        "miktar": 912839
+      }
+    ],
+    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 23 Aralık 2025 sürümü)",
+    "kaynak_link": "https://www.fao.org/faostat/en/#data/QCL",
+    "arastirma_tarihi": "2026-12-06"
+  }
 }

@@ -139,5 +139,34 @@
   "tarifler": [
     "kavun_buzlu_tatli",
     "karpuz_peynir_salatasi"
-  ]
+  ],
+  "uretim": {
+    "birim": "ton",
+    "kapsam": null,
+    "yillar": [
+      {
+        "yil": 2020,
+        "miktar": 3491554
+      },
+      {
+        "yil": 2021,
+        "miktar": 3468717
+      },
+      {
+        "yil": 2022,
+        "miktar": 3394783
+      },
+      {
+        "yil": 2023,
+        "miktar": 3147921
+      },
+      {
+        "yil": 2024,
+        "miktar": 3198000
+      }
+    ],
+    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 23 Aralık 2025 sürümü)",
+    "kaynak_link": "https://www.fao.org/faostat/en/#data/QCL",
+    "arastirma_tarihi": "2026-12-06"
+  }
 }

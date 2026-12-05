@@ -133,5 +133,34 @@
     "incir_receli",
     "incirli_yogurt",
     "cevizli_kuru_incir_tatlisi"
-  ]
+  ],
+  "uretim": {
+    "birim": "ton",
+    "kapsam": null,
+    "yillar": [
+      {
+        "yil": 2020,
+        "miktar": 320000
+      },
+      {
+        "yil": 2021,
+        "miktar": 320000
+      },
+      {
+        "yil": 2022,
+        "miktar": 350000
+      },
+      {
+        "yil": 2023,
+        "miktar": 356000
+      },
+      {
+        "yil": 2024,
+        "miktar": 375000
+      }
+    ],
+    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 23 Aralık 2025 sürümü)",
+    "kaynak_link": "https://www.fao.org/faostat/en/#data/QCL",
+    "arastirma_tarihi": "2026-12-06"
+  }
 }

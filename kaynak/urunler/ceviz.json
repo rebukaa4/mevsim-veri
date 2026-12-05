@@ -171,5 +171,34 @@
     "cevizli_kuru_incir_tatlisi",
     "firin_elma",
     "muhammara"
-  ]
+  ],
+  "uretim": {
+    "birim": "ton",
+    "kapsam": "Kabuklu.",
+    "yillar": [
+      {
+        "yil": 2020,
+        "miktar": 286706
+      },
+      {
+        "yil": 2021,
+        "miktar": 325000
+      },
+      {
+        "yil": 2022,
+        "miktar": 335000
+      },
+      {
+        "yil": 2023,
+        "miktar": 360000
+      },
+      {
+        "yil": 2024,
+        "miktar": 426000
+      }
+    ],
+    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 23 Aralık 2025 sürümü)",
+    "kaynak_link": "https://www.fao.org/faostat/en/#data/QCL",
+    "arastirma_tarihi": "2026-12-06"
+  }
 }

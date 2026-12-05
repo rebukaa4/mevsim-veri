@@ -118,5 +118,34 @@
     "findik_ezmesi",
     "taze_findikli_roka_salatasi",
     "findikli_ispanak_sote"
-  ]
+  ],
+  "uretim": {
+    "birim": "ton",
+    "kapsam": "Kabuklu.",
+    "yillar": [
+      {
+        "yil": 2020,
+        "miktar": 665000
+      },
+      {
+        "yil": 2021,
+        "miktar": 684000
+      },
+      {
+        "yil": 2022,
+        "miktar": 765000
+      },
+      {
+        "yil": 2023,
+        "miktar": 650000
+      },
+      {
+        "yil": 2024,
+        "miktar": 717000
+      }
+    ],
+    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 23 Aralık 2025 sürümü)",
+    "kaynak_link": "https://www.fao.org/faostat/en/#data/QCL",
+    "arastirma_tarihi": "2026-12-06"
+  }
 }
