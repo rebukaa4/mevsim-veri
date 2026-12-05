@@ -369,13 +369,16 @@ class GitHub:
         iss = self._calis("gh", "issue", "list", "--state", "all", "--search", f"{kimlik} in:title", "--json", "number,title")
         return any(kimlik in i["title"] for i in json.loads(iss or "[]"))
 
-    def pr_ac(self, kimlik: str, dosya_yolu: str, icerik: dict, baslik: str, govde_uret) -> tuple[str, int]:
+    def pr_ac(self, kimlik: str, dosya_yolu: str, icerik: dict, baslik: str, govde_uret, hazirla=None) -> tuple[str, int]:
         """Öneriyi açar; ("pr", no) ya da ("issue", no) döndürür.
 
         GitHub, depo ayarı izin vermiyorsa Actions'ın Pull Request açmasını reddeder
         ("not permitted to create or approve pull requests"). O durumda öneri dalı yine
         gönderilir ve aynı başlık ve metinle bir Issue açılır; Issue, dalı tek tıkla
         Pull Request'e çeviren bağlantıyı taşır. Depo güvenlik ayarı değiştirilmez.
+
+        `hazirla(agac)` verilirse tek not dosyası yazmak yerine o çağrılır ve çalışma
+        ağacındaki tüm değişiklikler öneriye girer.
         """
         dal = f"oneri/{kimlik}"
         self._calis("git", "fetch", "--quiet", "origin", "main")
@@ -384,13 +387,16 @@ class GitHub:
         try:
             self._calis("git", "worktree", "add", "--quiet", "-B", dal, str(agac), "FETCH_HEAD")
             hedef = agac / dosya_yolu
-            if hedef.exists():
+            if hazirla is not None:
+                hazirla(agac)                     # çok dosyalı öneri (ör. yıllık üretim rakamları)
+            elif hedef.exists():
                 raise RuntimeError("not dosyası main'de zaten var")
-            json_yaz(hedef, icerik)
+            else:
+                json_yaz(hedef, icerik)
             ok, kontrol = derle_kontrol(agac / "kaynak")
             if not ok:
                 raise RuntimeError(kontrol)
-            self._calis("git", *BOT, "add", dosya_yolu, cwd=agac)
+            self._calis("git", *BOT, "add", "-A" if hazirla is not None else dosya_yolu, cwd=agac)
             self._calis("git", *BOT, "commit", "--quiet", "-m", f"Öneri: {baslik}\n\nToplayıcı kuralı, kimlik {kimlik}.", cwd=agac)
             # oneri/* dalları yalnızca toplayıcıya aittir; yarım kalmış önceki denemenin dalı üzerine yazılır.
             self._calis("git", "push", "--quiet", "--force", "origin", f"{dal}:{dal}", cwd=agac)
@@ -406,7 +412,7 @@ class GitHub:
                     raise
                 depo = self._calis("gh", "repo", "view", "--json", "nameWithOwner", "-q", ".nameWithOwner").strip()
                 ek = ("\n\n---\n**Bu öneri bir Pull Request olarak açılamadı** (GitHub, otomatik işlerin Pull Request "
-                      "açmasına bu depoda izin vermiyor). Önerilen not dosyası "
+                      "açmasına bu depoda izin vermiyor). Önerilen değişiklik "
                       f"`{dal}` dalında hazır duruyor.\n\n"
                       f"- Kabul etmek için: [dalı Pull Request'e çevir](https://github.com/{depo}/compare/main...{dal}?expand=1) "
                       "ve birleştir (ya da Claude'dan yapmasını iste).\n"
