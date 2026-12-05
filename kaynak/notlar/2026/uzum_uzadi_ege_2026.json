@@ -1,0 +1,15 @@
+{
+ "id": "uzum_uzadi_ege_2026",
+ "urun_id": "uzum",
+ "kapsam_turu": "bolge",
+ "kapsam_id": "ege",
+ "sinyal_turu": "hal",
+ "baslik": "Üzüm takvim bittikten sonra da İzmir halinde",
+ "metin": "Takvimde Ege'deki hasat dönemi 15 Ekim tarihinde bitti, ama üzüm son 21 günde 4 pazar gününde İzmir halinde listelendi. Bu, sezonun uzadığını göstermez: ürün depodan, seradan ya da başka bölgeden gelmiş olabilir.",
+ "gecerlilik_bas": "2026-12-03",
+ "gecerlilik_bit": "2027-02-01",
+ "kaynak_adi": "İzmir Büyükşehir Belediyesi Açık Veri Portalı, sebze ve meyve hal bülteni (CC BY 4.0)",
+ "kaynak_link": "https://acikveri.bizizmir.com/dataset/sebze-ve-meyve-hal-fiyatlari",
+ "onay_tarihi": "2026-12-03",
+ "bildirimde_goster": false
+}
