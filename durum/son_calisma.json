@@ -1,5 +1,5 @@
 {
- "calisma_zamani": "2026-12-05T15:29:20+03:00",
+ "calisma_zamani": "2026-12-05T23:55:29+03:00",
  "bugun": "2026-12-05",
  "kuru": false,
  "kaynaklar": {
@@ -12,17 +12,11 @@
      "http": 204,
      "bayt": 0,
      "satir": 0
-    },
-    {
-     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-12-04",
-     "http": 200,
-     "bayt": 17963,
-     "satir": 84
     }
    ],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-12-05T15:29:20+03:00",
+   "son_basarili": "2026-12-05T23:55:29+03:00",
    "eslesmeyen": []
   },
   "izmir_balik": {
@@ -34,32 +28,29 @@
      "http": 204,
      "bayt": 0,
      "satir": 0
-    },
-    {
-     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/balik/2026-12-04",
-     "http": 204,
-     "bayt": 0,
-     "satir": 0
     }
    ],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-12-05T15:29:20+03:00",
+   "son_basarili": "2026-12-05T23:55:29+03:00",
    "eslesmeyen": []
   },
   "hks": {
    "ad": "Hal Kayıt Sistemi (Ticaret Bakanlığı), yalnızca ilk sayfa",
-   "durum": "hata",
+   "durum": "basarili",
    "istekler": [
     {
      "url": "https://www.hal.gov.tr/Sayfalar/FiyatDetaylari.aspx",
      "http": 200,
-     "bayt": 64541
+     "bayt": 64541,
+     "satir": 9,
+     "veri_tarihi": "2026-12-04"
     }
    ],
-   "hata": "KaynakHatasi: yapı değişmiş: bülten tarihi bulunamadı",
-   "ardisik_hata": 5,
-   "son_basarili": "2026-11-29T15:25:16+03:00"
+   "hata": null,
+   "ardisik_hata": 0,
+   "son_basarili": "2026-12-05T23:55:29+03:00",
+   "eslesmeyen": []
   },
   "konya": {
    "ad": "Konya BB meyve-sebze hali",
@@ -75,37 +66,36 @@
    ],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-12-05T15:29:20+03:00",
+   "son_basarili": "2026-12-05T23:55:29+03:00",
    "eslesmeyen": []
   },
   "resmi_gazete": {
    "ad": "Resmî Gazete günlük fihrist",
    "durum": "basarili",
-   "istekler": [
-    {
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205.htm",
-     "http": 200,
-     "bayt": 14912,
-     "satir": 17
-    }
-   ],
+   "istekler": [],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-12-05T15:29:20+03:00"
+   "son_basarili": "2026-12-05T23:55:29+03:00"
   }
  },
  "eslesmeyen_adlar": {},
  "oneriler": {
-  "acilan": [],
+  "acilan": [
+   {
+    "id": "borulce_uzadi_ege_2026",
+    "issue": 14
+   },
+   {
+    "id": "uzum_uzadi_ege_2026",
+    "issue": 15
+   }
+  ],
   "zaten_var": [],
   "kuru_gosterilen": [],
   "ertelendi": [],
   "suresi_doldu": [],
-  "hata": [
-   "borulce_uzadi_ege_2026: git push --quiet: To https://github.com/rebukaa4/mevsim-veri\n ! [rejected]        oneri/borulce_uzadi_ege_2026 -> oneri/borulce_uzadi_ege_2026 (fetch first)\nerror: failed to push some refs to 'https://github.com/rebukaa4/mevsim-veri'\nhint: Updates were rejected because the remote contains work that you do not\nhint: h",
-   "uzum_uzadi_ege_2026: git push --quiet: To https://github.com/rebukaa4/mevsim-veri\n ! [rejected]        oneri/uzum_uzadi_ege_2026 -> oneri/uzum_uzadi_ege_2026 (fetch first)\nerror: failed to push some refs to 'https://github.com/rebukaa4/mevsim-veri'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have lo"
-  ]
+  "hata": []
  },
- "son_basarili_calisma": "2026-12-05T15:29:20+03:00",
- "onceki_basarili_calisma": "2026-12-04T07:43:12+03:00"
+ "son_basarili_calisma": "2026-12-05T23:55:29+03:00",
+ "onceki_basarili_calisma": "2026-12-05T15:29:20+03:00"
 }

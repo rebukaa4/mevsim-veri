@@ -1,1 +1,16 @@
-{}
+{
+ "borulce_uzadi_ege_2026": {
+  "tur": "issue",
+  "no": 14,
+  "tarih": "2026-12-05",
+  "kural": "uzadi",
+  "urun_id": "borulce"
+ },
+ "uzum_uzadi_ege_2026": {
+  "tur": "issue",
+  "no": 15,
+  "tarih": "2026-12-05",
+  "kural": "uzadi",
+  "urun_id": "uzum"
+ }
+}

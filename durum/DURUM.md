@@ -1,27 +1,17 @@
 # Toplayıcı durumu
 
-Son çalışma: **2026-12-05T15:29:20+03:00** (Türkiye saati)
+Son çalışma: **2026-12-05T23:55:29+03:00** (Türkiye saati)
 
 | Kaynak | Durum | İstekler (HTTP, satır) | Üst üste hata |
 |---|---|---|---|
-| İzmir BB sebze-meyve hali | ✅ okundu | 204, 0; 200, 84 | 0 |
-| İzmir BB balık hali | ✅ okundu | 204, 0; 204, 0 | 0 |
-| Hal Kayıt Sistemi (Ticaret Bakanlığı), yalnızca ilk sayfa | ❌ okunamadı — KaynakHatasi: yapı değişmiş: bülten tarihi bulunamadı | 200, - | 5 |
+| İzmir BB sebze-meyve hali | ✅ okundu | 204, 0 | 0 |
+| İzmir BB balık hali | ✅ okundu | 204, 0 | 0 |
+| Hal Kayıt Sistemi (Ticaret Bakanlığı), yalnızca ilk sayfa | ✅ okundu | 200, 9 | 0 |
 | Konya BB meyve-sebze hali | ✅ okundu | 200, 95 | 0 |
-| Resmî Gazete günlük fihrist | ✅ okundu | 200, 17 | 0 |
+| Resmî Gazete günlük fihrist | ✅ okundu | - | 0 |
 
 ## Öneriler
-- Yeni açılan: yok
+- Yeni açılan: 14 (borulce_uzadi_ege_2026), 15 (uzum_uzadi_ege_2026)
 - Daha önce açılmış (yeniden açılmadı): 0
-- Açılamayan: borulce_uzadi_ege_2026: git push --quiet: To https://github.com/rebukaa4/mevsim-veri
- ! [rejected]        oneri/borulce_uzadi_ege_2026 -> oneri/borulce_uzadi_ege_2026 (fetch first)
-error: failed to push some refs to 'https://github.com/rebukaa4/mevsim-veri'
-hint: Updates were rejected because the remote contains work that you do not
-hint: h; uzum_uzadi_ege_2026: git push --quiet: To https://github.com/rebukaa4/mevsim-veri
- ! [rejected]        oneri/uzum_uzadi_ege_2026 -> oneri/uzum_uzadi_ege_2026 (fetch first)
-error: failed to push some refs to 'https://github.com/rebukaa4/mevsim-veri'
-hint: Updates were rejected because the remote contains work that you do not
-hint: have lo
-- Bugün yeni bir işaret yok. Bu normaldir.
 
 Kaynak atfı: İzmir Büyükşehir Belediyesi Açık Veri Portalı (acikveri.bizizmir.com), CC BY 4.0 lisansıyla.
