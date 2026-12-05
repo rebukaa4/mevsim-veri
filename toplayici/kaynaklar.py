@@ -184,10 +184,11 @@ def hks_ayristir(http: int | None, govde: bytes) -> Gozlem:
     if http != 200:
         raise KaynakHatasi(f"HTTP {http}")
     t = govde.decode("utf-8", errors="replace")
-    m = re.search(r"\((\d{2})\.(\d{2})\.(\d{4}) Tarihli Veriler", t)
+    # Site günü ve ayı başında sıfır olmadan da yazar ("4.12.2026"); iki biçim de kabul edilir.
+    m = re.search(r"\((\d{1,2})\.(\d{1,2})\.(\d{4}) Tarihli Veriler", t)
     if not m:
         raise KaynakHatasi("yapı değişmiş: bülten tarihi bulunamadı")
-    tarih = f"{m.group(3)}-{m.group(2)}-{m.group(1)}"
+    tarih = f"{m.group(3)}-{int(m.group(2)):02d}-{int(m.group(1)):02d}"
     i = t.find("gvFiyatlar")
     if i < 0:
         raise KaynakHatasi("yapı değişmiş: fiyat tablosu bulunamadı")
