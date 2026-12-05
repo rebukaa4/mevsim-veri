@@ -13,6 +13,15 @@
   "resmi_gazete": {"acik": true, "ad": "Resmî Gazete günlük fihrist"},
   "konya": {"acik": true, "ad": "Konya BB meyve-sebze hali"}
  },
+ "uretim": {
+  "acik": true,
+  "aciklama": "Yıllık üretim rakamı denetimi (toplayici/uretim.py). Her çalışmada yalnızca dosyanın son değişiklik tarihine bakılır; tarih değişmişse dosya indirilir.",
+  "url": "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_Asia.zip",
+  "alan_kodu": "223",
+  "yil_sayisi": 5,
+  "uyari_ardisik_hata": 7,
+  "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; {surum} sürümü)"
+ },
  "yil_boyu_takvim_gun": 330,
  "yil_boyu_halde_oran": 0.75,
  "gunluk_en_fazla_oneri": 2,

@@ -56,6 +56,12 @@ jobs:
           ARG=""
           if [ "$KURU" = "true" ]; then ARG="--kuru"; fi
           python toplayici/toplayici.py --durum-dizini _durum/durum --kaynak "$KAYNAK" $ARG
+      - name: Yıllık üretim rakamlarını denetle
+        if: env.KAYNAK == 'hepsi'
+        run: |
+          ARG=""
+          if [ "$KURU" = "true" ]; then ARG="--kuru"; fi
+          python toplayici/uretim.py --durum-dizini _durum/durum $ARG
       - name: Durumu kaydet (durum dalı)
         if: env.KURU != 'true'
         run: |
