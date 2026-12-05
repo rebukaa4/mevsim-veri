@@ -185,5 +185,34 @@
     "kestane_haslama",
     "firin_kestane",
     "kestaneli_pilav"
-  ]
+  ],
+  "uretim": {
+    "birim": "ton",
+    "kapsam": "Kabuklu.",
+    "yillar": [
+      {
+        "yil": 2020,
+        "miktar": 76045
+      },
+      {
+        "yil": 2021,
+        "miktar": 77792
+      },
+      {
+        "yil": 2022,
+        "miktar": 80200
+      },
+      {
+        "yil": 2023,
+        "miktar": 71156
+      },
+      {
+        "yil": 2024,
+        "miktar": 74300
+      }
+    ],
+    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 23 Aralık 2025 sürümü)",
+    "kaynak_link": "https://www.fao.org/faostat/en/#data/QCL",
+    "arastirma_tarihi": "2026-12-06"
+  }
 }

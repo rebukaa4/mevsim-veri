@@ -157,5 +157,34 @@
   "tarifler": [
     "meyveli_yogurt_kasesi",
     "hurmali_kis_salatasi"
-  ]
+  ],
+  "uretim": {
+    "birim": "ton",
+    "kapsam": null,
+    "yillar": [
+      {
+        "yil": 2020,
+        "miktar": 60661
+      },
+      {
+        "yil": 2021,
+        "miktar": 77131
+      },
+      {
+        "yil": 2022,
+        "miktar": 97560
+      },
+      {
+        "yil": 2023,
+        "miktar": 127314
+      },
+      {
+        "yil": 2024,
+        "miktar": 142584
+      }
+    ],
+    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 23 Aralık 2025 sürümü)",
+    "kaynak_link": "https://www.fao.org/faostat/en/#data/QCL",
+    "arastirma_tarihi": "2026-12-06"
+  }
 }

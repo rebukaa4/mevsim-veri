@@ -157,5 +157,34 @@
     "zeytinyagli_bezelye",
     "bezelyeli_bulgur_pilavi",
     "zeytinyagli_enginar"
-  ]
+  ],
+  "uretim": {
+    "birim": "ton",
+    "kapsam": "Taze bezelye.",
+    "yillar": [
+      {
+        "yil": 2020,
+        "miktar": 108492
+      },
+      {
+        "yil": 2021,
+        "miktar": 111625
+      },
+      {
+        "yil": 2022,
+        "miktar": 120455
+      },
+      {
+        "yil": 2023,
+        "miktar": 147344
+      },
+      {
+        "yil": 2024,
+        "miktar": 138687
+      }
+    ],
+    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 23 Aralık 2025 sürümü)",
+    "kaynak_link": "https://www.fao.org/faostat/en/#data/QCL",
+    "arastirma_tarihi": "2026-12-06"
+  }
 }

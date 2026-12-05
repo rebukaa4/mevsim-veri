@@ -137,5 +137,34 @@
     "kozlenmis_patlican_salatasi",
     "imam_bayildi",
     "sebzeli_turlu"
-  ]
+  ],
+  "uretim": {
+    "birim": "ton",
+    "kapsam": null,
+    "yillar": [
+      {
+        "yil": 2020,
+        "miktar": 835422
+      },
+      {
+        "yil": 2021,
+        "miktar": 832938
+      },
+      {
+        "yil": 2022,
+        "miktar": 781242
+      },
+      {
+        "yil": 2023,
+        "miktar": 817591
+      },
+      {
+        "yil": 2024,
+        "miktar": 827004
+      }
+    ],
+    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 23 Aralık 2025 sürümü)",
+    "kaynak_link": "https://www.fao.org/faostat/en/#data/QCL",
+    "arastirma_tarihi": "2026-12-06"
+  }
 }

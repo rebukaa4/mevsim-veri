@@ -1,0 +1,636 @@
+{
+  "aciklama": "Türkiye'nin yıllık üretim miktarı (ton). FAOSTAT 'Crops and livestock products' toplu dosyasından, yalnızca beş yılın tamamı 'A — Official figure' (ülkenin resmî bildirimi) bayraklı kalemler alınır. Rakamlar Türkiye genelidir; yöresel ürünlere yazılmaz. Fiyat ya da neden-sonuç yorumu eklenmez.",
+  "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 23 Aralık 2025 sürümü)",
+  "kaynak_link": "https://www.fao.org/faostat/en/#data/QCL",
+  "arastirma_tarihi": "2026-12-06",
+  "birim": "ton",
+  "urunler": {
+    "antep_fistigi": {
+      "fao_kalem": "223 Pistachios, in shell",
+      "kapsam": "Kabuklu.",
+      "yillar": {
+        "2020": 296376,
+        "2021": 119355,
+        "2022": 239289,
+        "2023": 176000,
+        "2024": 383000
+      }
+    },
+    "armut": {
+      "fao_kalem": "521 Pears",
+      "kapsam": null,
+      "yillar": {
+        "2020": 545569,
+        "2021": 530349,
+        "2022": 551086,
+        "2023": 534513,
+        "2024": 630500
+      }
+    },
+    "avokado": {
+      "fao_kalem": "572 Avocados",
+      "kapsam": null,
+      "yillar": {
+        "2020": 5923,
+        "2021": 9081,
+        "2022": 40181,
+        "2023": 38462,
+        "2024": 64500
+      }
+    },
+    "ayva": {
+      "fao_kalem": "523 Quinces",
+      "kapsam": null,
+      "yillar": {
+        "2020": 189251,
+        "2021": 192012,
+        "2022": 197503,
+        "2023": 192237,
+        "2024": 203186
+      }
+    },
+    "bakla": {
+      "fao_kalem": "420 Broad beans and horse beans, green",
+      "kapsam": "Taze bakla.",
+      "yillar": {
+        "2020": 54317,
+        "2021": 41162,
+        "2022": 38163,
+        "2023": 32825,
+        "2024": 33089
+      }
+    },
+    "balkabagi": {
+      "fao_kalem": "394 Pumpkins, squash and gourds",
+      "kapsam": "Tüm kabaklar birlikte (sakız kabağı, balkabağı, kestane kabağı).",
+      "yillar": {
+        "2020": 698051,
+        "2021": 771651,
+        "2022": 744300,
+        "2023": 726594,
+        "2024": 741952
+      }
+    },
+    "bamya": {
+      "fao_kalem": "430 Okra",
+      "kapsam": null,
+      "yillar": {
+        "2020": 40654,
+        "2021": 32423,
+        "2022": 30484,
+        "2023": 29120,
+        "2024": 28152
+      }
+    },
+    "beyaz_lahana": {
+      "fao_kalem": "358 Cabbages",
+      "kapsam": "Tüm baş lahanalar birlikte (beyaz, kırmızı, kara).",
+      "yillar": {
+        "2020": 851648,
+        "2021": 860123,
+        "2022": 964296,
+        "2023": 988111,
+        "2024": 912839
+      }
+    },
+    "bezelye": {
+      "fao_kalem": "417 Peas, green",
+      "kapsam": "Taze bezelye.",
+      "yillar": {
+        "2020": 108492,
+        "2021": 111625,
+        "2022": 120455,
+        "2023": 147344,
+        "2024": 138687
+      }
+    },
+    "brokoli": {
+      "fao_kalem": "393 Cauliflowers and broccoli",
+      "kapsam": "Karnabahar ve brokoli birlikte.",
+      "yillar": {
+        "2020": 311391,
+        "2021": 339331,
+        "2022": 346649,
+        "2023": 367566,
+        "2024": 393214
+      }
+    },
+    "can_erik": {
+      "fao_kalem": "536 Plums and sloes",
+      "kapsam": "Tüm erikler birlikte.",
+      "yillar": {
+        "2020": 329056,
+        "2021": 332533,
+        "2022": 348750,
+        "2023": 355132,
+        "2024": 376000
+      }
+    },
+    "carliston_biber": {
+      "fao_kalem": "401 Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",
+      "kapsam": "Tüm taze biberler birlikte (sivri, dolmalık, çarliston, kapya, salçalık).",
+      "yillar": {
+        "2020": 2636905,
+        "2021": 3091295,
+        "2022": 3018775,
+        "2023": 3081010,
+        "2024": 3428038
+      }
+    },
+    "ceviz": {
+      "fao_kalem": "222 Walnuts, in shell",
+      "kapsam": "Kabuklu.",
+      "yillar": {
+        "2020": 286706,
+        "2021": 325000,
+        "2022": 335000,
+        "2023": 360000,
+        "2024": 426000
+      }
+    },
+    "cilek": {
+      "fao_kalem": "544 Strawberries",
+      "kapsam": null,
+      "yillar": {
+        "2020": 546525,
+        "2021": 669195,
+        "2022": 728112,
+        "2023": 676818,
+        "2024": 606254
+      }
+    },
+    "dolmalik_biber": {
+      "fao_kalem": "401 Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",
+      "kapsam": "Tüm taze biberler birlikte (sivri, dolmalık, çarliston, kapya, salçalık).",
+      "yillar": {
+        "2020": 2636905,
+        "2021": 3091295,
+        "2022": 3018775,
+        "2023": 3081010,
+        "2024": 3428038
+      }
+    },
+    "domates": {
+      "fao_kalem": "388 Tomatoes",
+      "kapsam": null,
+      "yillar": {
+        "2020": 13204015,
+        "2021": 13095258,
+        "2022": 13000000,
+        "2023": 13300000,
+        "2024": 14617000
+      }
+    },
+    "elma": {
+      "fao_kalem": "515 Apples",
+      "kapsam": null,
+      "yillar": {
+        "2020": 4300486,
+        "2021": 4493264,
+        "2022": 4817500,
+        "2023": 4602517,
+        "2024": 4420185
+      }
+    },
+    "enginar": {
+      "fao_kalem": "366 Artichokes",
+      "kapsam": null,
+      "yillar": {
+        "2020": 39280,
+        "2021": 40114,
+        "2022": 40815,
+        "2023": 36473,
+        "2024": 38077
+      }
+    },
+    "erik": {
+      "fao_kalem": "536 Plums and sloes",
+      "kapsam": "Tüm erikler birlikte.",
+      "yillar": {
+        "2020": 329056,
+        "2021": 332533,
+        "2022": 348750,
+        "2023": 355132,
+        "2024": 376000
+      }
+    },
+    "findik": {
+      "fao_kalem": "225 Hazelnuts, in shell",
+      "kapsam": "Kabuklu.",
+      "yillar": {
+        "2020": 665000,
+        "2021": 684000,
+        "2022": 765000,
+        "2023": 650000,
+        "2024": 717000
+      }
+    },
+    "greyfurt": {
+      "fao_kalem": "507 Pomelos and grapefruits",
+      "kapsam": null,
+      "yillar": {
+        "2020": 238012,
+        "2021": 249000,
+        "2022": 198000,
+        "2023": 284565,
+        "2024": 150000
+      }
+    },
+    "havuc": {
+      "fao_kalem": "426 Carrots and turnips",
+      "kapsam": "Havuç ve şalgam birlikte.",
+      "yillar": {
+        "2020": 591377,
+        "2021": 592842,
+        "2022": 790983,
+        "2023": 780294,
+        "2024": 895209
+      }
+    },
+    "incir": {
+      "fao_kalem": "569 Figs",
+      "kapsam": null,
+      "yillar": {
+        "2020": 320000,
+        "2021": 320000,
+        "2022": 350000,
+        "2023": 356000,
+        "2024": 375000
+      }
+    },
+    "ispanak": {
+      "fao_kalem": "373 Spinach",
+      "kapsam": null,
+      "yillar": {
+        "2020": 231515,
+        "2021": 218355,
+        "2022": 230071,
+        "2023": 232699,
+        "2024": 237216
+      }
+    },
+    "kapya_biber": {
+      "fao_kalem": "401 Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",
+      "kapsam": "Tüm taze biberler birlikte (sivri, dolmalık, çarliston, kapya, salçalık).",
+      "yillar": {
+        "2020": 2636905,
+        "2021": 3091295,
+        "2022": 3018775,
+        "2023": 3081010,
+        "2024": 3428038
+      }
+    },
+    "kara_lahana": {
+      "fao_kalem": "358 Cabbages",
+      "kapsam": "Tüm baş lahanalar birlikte (beyaz, kırmızı, kara).",
+      "yillar": {
+        "2020": 851648,
+        "2021": 860123,
+        "2022": 964296,
+        "2023": 988111,
+        "2024": 912839
+      }
+    },
+    "karnabahar": {
+      "fao_kalem": "393 Cauliflowers and broccoli",
+      "kapsam": "Karnabahar ve brokoli birlikte.",
+      "yillar": {
+        "2020": 311391,
+        "2021": 339331,
+        "2022": 346649,
+        "2023": 367566,
+        "2024": 393214
+      }
+    },
+    "karpuz": {
+      "fao_kalem": "567 Watermelons",
+      "kapsam": null,
+      "yillar": {
+        "2020": 3491554,
+        "2021": 3468717,
+        "2022": 3394783,
+        "2023": 3147921,
+        "2024": 3198000
+      }
+    },
+    "kavun": {
+      "fao_kalem": "568 Cantaloupes and other melons",
+      "kapsam": null,
+      "yillar": {
+        "2020": 1724856,
+        "2021": 1638638,
+        "2022": 1587230,
+        "2023": 1403214,
+        "2024": 1479000
+      }
+    },
+    "kayisi": {
+      "fao_kalem": "526 Apricots",
+      "kapsam": null,
+      "yillar": {
+        "2020": 833398,
+        "2021": 800000,
+        "2022": 803000,
+        "2023": 750000,
+        "2024": 1269000
+      }
+    },
+    "keciboynuzu": {
+      "fao_kalem": "461 Locust beans (carobs)",
+      "kapsam": null,
+      "yillar": {
+        "2020": 18806,
+        "2021": 20633,
+        "2022": 25106,
+        "2023": 24561,
+        "2024": 25000
+      }
+    },
+    "kestane": {
+      "fao_kalem": "220 Chestnuts, in shell",
+      "kapsam": "Kabuklu.",
+      "yillar": {
+        "2020": 76045,
+        "2021": 77792,
+        "2022": 80200,
+        "2023": 71156,
+        "2024": 74300
+      }
+    },
+    "kiraz": {
+      "fao_kalem": "531 Cherries",
+      "kapsam": null,
+      "yillar": {
+        "2020": 724944,
+        "2021": 689834,
+        "2022": 656041,
+        "2023": 736791,
+        "2024": 726500
+      }
+    },
+    "kirmizi_lahana": {
+      "fao_kalem": "358 Cabbages",
+      "kapsam": "Tüm baş lahanalar birlikte (beyaz, kırmızı, kara).",
+      "yillar": {
+        "2020": 851648,
+        "2021": 860123,
+        "2022": 964296,
+        "2023": 988111,
+        "2024": 912839
+      }
+    },
+    "kivi": {
+      "fao_kalem": "592 Kiwi fruit",
+      "kapsam": null,
+      "yillar": {
+        "2020": 73745,
+        "2021": 86362,
+        "2022": 100772,
+        "2023": 89831,
+        "2024": 92249
+      }
+    },
+    "kuru_sogan": {
+      "fao_kalem": "403 Onions and shallots, dry (excluding dehydrated)",
+      "kapsam": null,
+      "yillar": {
+        "2020": 2280000,
+        "2021": 2500000,
+        "2022": 2350000,
+        "2023": 2600000,
+        "2024": 2632000
+      }
+    },
+    "limon": {
+      "fao_kalem": "497 Lemons and limes",
+      "kapsam": null,
+      "yillar": {
+        "2020": 1188517,
+        "2021": 1550000,
+        "2022": 1323000,
+        "2023": 2325726,
+        "2024": 1730000
+      }
+    },
+    "mandalina": {
+      "fao_kalem": "495 Tangerines, mandarins, clementines",
+      "kapsam": null,
+      "yillar": {
+        "2020": 1585629,
+        "2021": 1819000,
+        "2022": 1865000,
+        "2023": 2952775,
+        "2024": 1988000
+      }
+    },
+    "mantar": {
+      "fao_kalem": "449 Mushrooms and truffles",
+      "kapsam": null,
+      "yillar": {
+        "2020": 55455,
+        "2021": 61460,
+        "2022": 65636,
+        "2023": 71479,
+        "2024": 75340
+      }
+    },
+    "marul": {
+      "fao_kalem": "372 Lettuce and chicory",
+      "kapsam": "Tüm marullar ve hindiba birlikte.",
+      "yillar": {
+        "2020": 520151,
+        "2021": 540569,
+        "2022": 561990,
+        "2023": 577773,
+        "2024": 602848
+      }
+    },
+    "muz": {
+      "fao_kalem": "486 Bananas",
+      "kapsam": null,
+      "yillar": {
+        "2020": 728133,
+        "2021": 883455,
+        "2022": 997244,
+        "2023": 930240,
+        "2024": 875000
+      }
+    },
+    "nektarin": {
+      "fao_kalem": "534 Peaches and nectarines",
+      "kapsam": "Şeftali ve nektarin birlikte.",
+      "yillar": {
+        "2020": 892048,
+        "2021": 891857,
+        "2022": 1008185,
+        "2023": 1076852,
+        "2024": 1179041
+      }
+    },
+    "patates": {
+      "fao_kalem": "116 Potatoes",
+      "kapsam": null,
+      "yillar": {
+        "2020": 5200000,
+        "2021": 5100000,
+        "2022": 5200000,
+        "2023": 5700000,
+        "2024": 6900000
+      }
+    },
+    "patlican": {
+      "fao_kalem": "399 Eggplants (aubergines)",
+      "kapsam": null,
+      "yillar": {
+        "2020": 835422,
+        "2021": 832938,
+        "2022": 781242,
+        "2023": 817591,
+        "2024": 827004
+      }
+    },
+    "pirasa": {
+      "fao_kalem": "407 Leeks and other alliaceous vegetables",
+      "kapsam": "Pırasa ve benzeri soğansı sebzeler birlikte.",
+      "yillar": {
+        "2020": 225480,
+        "2021": 213192,
+        "2022": 168710,
+        "2023": 160853,
+        "2024": 151277
+      }
+    },
+    "portakal": {
+      "fao_kalem": "490 Oranges",
+      "kapsam": null,
+      "yillar": {
+        "2020": 1333975,
+        "2021": 1742000,
+        "2022": 1322000,
+        "2023": 2311335,
+        "2024": 1610000
+      }
+    },
+    "sakiz_kabak": {
+      "fao_kalem": "394 Pumpkins, squash and gourds",
+      "kapsam": "Tüm kabaklar birlikte (sakız kabağı, balkabağı, kestane kabağı).",
+      "yillar": {
+        "2020": 698051,
+        "2021": 771651,
+        "2022": 744300,
+        "2023": 726594,
+        "2024": 741952
+      }
+    },
+    "salatalik": {
+      "fao_kalem": "397 Cucumbers and gherkins",
+      "kapsam": "Sofralık hıyar ve turşuluk kornişon birlikte.",
+      "yillar": {
+        "2020": 1886239,
+        "2021": 1890160,
+        "2022": 1938545,
+        "2023": 1871712,
+        "2024": 1742900
+      }
+    },
+    "seftali": {
+      "fao_kalem": "534 Peaches and nectarines",
+      "kapsam": "Şeftali ve nektarin birlikte.",
+      "yillar": {
+        "2020": 892048,
+        "2021": 891857,
+        "2022": 1008185,
+        "2023": 1076852,
+        "2024": 1179041
+      }
+    },
+    "sivri_biber": {
+      "fao_kalem": "401 Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",
+      "kapsam": "Tüm taze biberler birlikte (sivri, dolmalık, çarliston, kapya, salçalık).",
+      "yillar": {
+        "2020": 2636905,
+        "2021": 3091295,
+        "2022": 3018775,
+        "2023": 3081010,
+        "2024": 3428038
+      }
+    },
+    "taze_fasulye": {
+      "fao_kalem": "414 Other beans, green",
+      "kapsam": null,
+      "yillar": {
+        "2020": 547349,
+        "2021": 510366,
+        "2022": 519713,
+        "2023": 505203,
+        "2024": 507061
+      }
+    },
+    "taze_sogan": {
+      "fao_kalem": "402 Onions and shallots, green",
+      "kapsam": null,
+      "yillar": {
+        "2020": 129023,
+        "2021": 126185,
+        "2022": 124631,
+        "2023": 115702,
+        "2024": 108184
+      }
+    },
+    "trabzon_hurmasi": {
+      "fao_kalem": "587 Persimmons",
+      "kapsam": null,
+      "yillar": {
+        "2020": 60661,
+        "2021": 77131,
+        "2022": 97560,
+        "2023": 127314,
+        "2024": 142584
+      }
+    },
+    "uzum": {
+      "fao_kalem": "560 Grapes",
+      "kapsam": "Sofralık, kurutmalık ve şaraplık üzüm birlikte.",
+      "yillar": {
+        "2020": 4208908,
+        "2021": 3670000,
+        "2022": 4165000,
+        "2023": 3400000,
+        "2024": 3468000
+      }
+    },
+    "visne": {
+      "fao_kalem": "530 Sour cherries",
+      "kapsam": null,
+      "yillar": {
+        "2020": 189184,
+        "2021": 183757,
+        "2022": 176770,
+        "2023": 211291,
+        "2024": 206700
+      }
+    },
+    "yer_fistigi": {
+      "fao_kalem": "242 Groundnuts, excluding shelled",
+      "kapsam": "Kabuklu.",
+      "yillar": {
+        "2020": 215927,
+        "2021": 234167,
+        "2022": 186340,
+        "2023": 185137,
+        "2024": 246796
+      }
+    },
+    "zeytin": {
+      "fao_kalem": "260 Olives",
+      "kapsam": "Sofralık ve yağlık zeytin birlikte.",
+      "yillar": {
+        "2020": 1316626,
+        "2021": 1738680,
+        "2022": 2976000,
+        "2023": 1520000,
+        "2024": 3750000
+      }
+    }
+  }
+}

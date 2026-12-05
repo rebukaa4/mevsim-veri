@@ -150,5 +150,34 @@
     "cilek_receli",
     "cilekli_muhallebi",
     "meyveli_yogurt_kasesi"
-  ]
+  ],
+  "uretim": {
+    "birim": "ton",
+    "kapsam": null,
+    "yillar": [
+      {
+        "yil": 2020,
+        "miktar": 546525
+      },
+      {
+        "yil": 2021,
+        "miktar": 669195
+      },
+      {
+        "yil": 2022,
+        "miktar": 728112
+      },
+      {
+        "yil": 2023,
+        "miktar": 676818
+      },
+      {
+        "yil": 2024,
+        "miktar": 606254
+      }
+    ],
+    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 23 Aralık 2025 sürümü)",
+    "kaynak_link": "https://www.fao.org/faostat/en/#data/QCL",
+    "arastirma_tarihi": "2026-12-06"
+  }
 }

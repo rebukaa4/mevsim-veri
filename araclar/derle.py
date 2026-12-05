@@ -352,6 +352,15 @@ def kurallari_dogrula(veri: dict, hatalar: list[str], uyarilar: list[str], oncek
             if not _dolu(u.get("enerji_durum")):
                 uyarilar.append(f"{on}: enerji_durum (ör. 'çiğ, yenebilir kısım') yazılmamış")
 
+        # Üretim miktarı (isteğe bağlı): yıllar art arda ve artan; yöresel ürüne Türkiye geneli rakam yazılmaz
+        uretim = u.get("uretim")
+        if isinstance(uretim, dict):
+            yillar = [y.get("yil") for y in uretim.get("yillar") or [] if isinstance(y, dict)]
+            if any(not isinstance(y, int) for y in yillar) or yillar != list(range(yillar[0], yillar[0] + len(yillar))) if yillar else False:
+                hatalar.append(f"{on}: uretim yılları art arda ve artan sırada olmalı")
+            if u.get("yoresel_il_id"):
+                hatalar.append(f"{on}: yöresel ürüne Türkiye geneli üretim rakamı yazılamaz")
+
         # "Nasıl hazırlanır?" zorunluluğu (Karar 9)
         if u.get("kategori_id") == "ot" or u.get("az_bilinen") is True:
             if not (u.get("hazirlama_adimlari") or []):

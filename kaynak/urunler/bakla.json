@@ -158,5 +158,34 @@
   "tarifler": [
     "zeytinyagli_bakla",
     "yogurtlu_taze_bakla"
-  ]
+  ],
+  "uretim": {
+    "birim": "ton",
+    "kapsam": "Taze bakla.",
+    "yillar": [
+      {
+        "yil": 2020,
+        "miktar": 54317
+      },
+      {
+        "yil": 2021,
+        "miktar": 41162
+      },
+      {
+        "yil": 2022,
+        "miktar": 38163
+      },
+      {
+        "yil": 2023,
+        "miktar": 32825
+      },
+      {
+        "yil": 2024,
+        "miktar": 33089
+      }
+    ],
+    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 23 Aralık 2025 sürümü)",
+    "kaynak_link": "https://www.fao.org/faostat/en/#data/QCL",
+    "arastirma_tarihi": "2026-12-06"
+  }
 }

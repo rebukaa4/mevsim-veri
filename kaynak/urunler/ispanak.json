@@ -151,5 +151,34 @@
     "zeytinyagli_ispanak",
     "ispanak_borani",
     "otlu_borek"
-  ]
+  ],
+  "uretim": {
+    "birim": "ton",
+    "kapsam": null,
+    "yillar": [
+      {
+        "yil": 2020,
+        "miktar": 231515
+      },
+      {
+        "yil": 2021,
+        "miktar": 218355
+      },
+      {
+        "yil": 2022,
+        "miktar": 230071
+      },
+      {
+        "yil": 2023,
+        "miktar": 232699
+      },
+      {
+        "yil": 2024,
+        "miktar": 237216
+      }
+    ],
+    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 23 Aralık 2025 sürümü)",
+    "kaynak_link": "https://www.fao.org/faostat/en/#data/QCL",
+    "arastirma_tarihi": "2026-12-06"
+  }
 }

@@ -136,6 +136,25 @@
         "az_bilinen": {"type": "boolean"},
         "bilinirlik": {"type": ["integer", "null"], "minimum": 1, "maximum": 5, "description": "İsteğe bağlı. 1 = herkes düzenli alır ... 5 = nadir / uzman işi."},
         "siralama": {"type": ["integer", "null"], "minimum": 1, "description": "İsteğe bağlı. Kategori içinde en tanınandan en az tanınana sıra (1 = en üstte)."},
+        "uretim": {
+          "description": "İsteğe bağlı. Türkiye'nin yıllık üretim miktarı (resmî rakam, son yıllar). Fiyat ya da yorum içermez.",
+          "type": ["object", "null"], "additionalProperties": false,
+          "required": ["birim", "kapsam", "yillar", "kaynak_adi", "kaynak_link", "arastirma_tarihi"],
+          "properties": {
+            "birim": {"enum": ["ton"]},
+            "kapsam": {"$ref": "#/$defs/metin_bos"},
+            "yillar": {
+              "type": "array", "minItems": 3, "maxItems": 6,
+              "items": {
+                "type": "object", "additionalProperties": false, "required": ["yil", "miktar"],
+                "properties": {"yil": {"type": "integer", "minimum": 2000, "maximum": 2100}, "miktar": {"type": "integer", "minimum": 0}}
+              }
+            },
+            "kaynak_adi": {"$ref": "#/$defs/metin"},
+            "kaynak_link": {"$ref": "#/$defs/link_bos"},
+            "arastirma_tarihi": {"$ref": "#/$defs/tarih"}
+          }
+        },
         "tanitim": {"$ref": "#/$defs/metin_bos"},
         "hazirlama_adimlari": {"$ref": "#/$defs/metin_dizisi"},
         "hazirlama_kaynak_adi": {"$ref": "#/$defs/metin_bos"},

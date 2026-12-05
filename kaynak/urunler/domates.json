@@ -133,5 +133,34 @@
     "coban_salatasi",
     "menemen",
     "zeytinyagli_taze_fasulye"
-  ]
+  ],
+  "uretim": {
+    "birim": "ton",
+    "kapsam": null,
+    "yillar": [
+      {
+        "yil": 2020,
+        "miktar": 13204015
+      },
+      {
+        "yil": 2021,
+        "miktar": 13095258
+      },
+      {
+        "yil": 2022,
+        "miktar": 13000000
+      },
+      {
+        "yil": 2023,
+        "miktar": 13300000
+      },
+      {
+        "yil": 2024,
+        "miktar": 14617000
+      }
+    ],
+    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 23 Aralık 2025 sürümü)",
+    "kaynak_link": "https://www.fao.org/faostat/en/#data/QCL",
+    "arastirma_tarihi": "2026-12-06"
+  }
 }

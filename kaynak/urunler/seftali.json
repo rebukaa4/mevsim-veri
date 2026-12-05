@@ -133,5 +133,34 @@
     "meyveli_yogurt_kasesi",
     "seftali_kompostosu",
     "seftali_receli"
-  ]
+  ],
+  "uretim": {
+    "birim": "ton",
+    "kapsam": "Şeftali ve nektarin birlikte.",
+    "yillar": [
+      {
+        "yil": 2020,
+        "miktar": 892048
+      },
+      {
+        "yil": 2021,
+        "miktar": 891857
+      },
+      {
+        "yil": 2022,
+        "miktar": 1008185
+      },
+      {
+        "yil": 2023,
+        "miktar": 1076852
+      },
+      {
+        "yil": 2024,
+        "miktar": 1179041
+      }
+    ],
+    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 23 Aralık 2025 sürümü)",
+    "kaynak_link": "https://www.fao.org/faostat/en/#data/QCL",
+    "arastirma_tarihi": "2026-12-06"
+  }
 }

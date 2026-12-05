@@ -14,6 +14,7 @@ Bu klasördeki elle bakımlı dosyalar:
   araclar/mevsim/<bolge_id>.json        (bölge başına sezon satırları + kaynak listesi; ör. ege.json, akdeniz.json, marmara.json, karadeniz.json,
                                          ic_anadolu.json, guneydogu_anadolu.json, dogu_anadolu.json)
   araclar/bilinirlik.json               (kategori içi tanınırlık sırası: bilinirlik + siralama)
+  araclar/uretim.json                   (Türkiye yıllık üretim miktarı, son 5 yıl; FAOSTAT resmî rakamları)
 
 Bölge dosyası: {"aciklama", "arastirma_tarihi", "kaynaklar": {kod: {ad, link}}, "satirlar": [...]}.
 Satırın kaynağı ya "kaynaklar" (kod listesi) ya da doğrudan "kaynak_adi" + "kaynak_link" ile yazılır.
@@ -349,6 +350,21 @@ def main(argv=None) -> int:
     for uid, (duzey, sira) in bilinirlik.items():
         if uid in cikti:
             cikti[uid]["bilinirlik"], cikti[uid]["siralama"] = duzey, sira
+
+    # Türkiye yıllık üretim miktarı (isteğe bağlı; yalnızca genel ürünlere, resmî rakam)
+    uretim = json_oku(Path(__file__).with_name("uretim.json"))
+    for uid, kalem in uretim["urunler"].items():
+        if uid not in cikti:
+            hatalar.append(f"uretim: bilinmeyen ürün {uid}")
+        elif cikti[uid]["yoresel_il_id"]:
+            hatalar.append(f"uretim: yöresel ürüne Türkiye geneli rakam yazılamaz: {uid}")
+        else:
+            cikti[uid]["uretim"] = {
+                "birim": uretim["birim"], "kapsam": kalem.get("kapsam"),
+                "yillar": [{"yil": int(y), "miktar": m} for y, m in sorted(kalem["yillar"].items())],
+                "kaynak_adi": uretim["kaynak_adi"], "kaynak_link": uretim["kaynak_link"],
+                "arastirma_tarihi": uretim["arastirma_tarihi"],
+            }
 
     # Acıpayam Çakır Havucu: tescil No 1897'ye göre turuncu Nantes tipi havuç; mor/siyah ifadesi kalmamalı
     acipayam = json.dumps(cikti.get("acipayam_havucu", {}), ensure_ascii=False).lower()

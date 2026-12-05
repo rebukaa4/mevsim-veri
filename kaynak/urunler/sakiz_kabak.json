@@ -149,5 +149,34 @@
     "kabak_mucveri",
     "zeytinyagli_kabak",
     "sebzeli_turlu"
-  ]
+  ],
+  "uretim": {
+    "birim": "ton",
+    "kapsam": "Tüm kabaklar birlikte (sakız kabağı, balkabağı, kestane kabağı).",
+    "yillar": [
+      {
+        "yil": 2020,
+        "miktar": 698051
+      },
+      {
+        "yil": 2021,
+        "miktar": 771651
+      },
+      {
+        "yil": 2022,
+        "miktar": 744300
+      },
+      {
+        "yil": 2023,
+        "miktar": 726594
+      },
+      {
+        "yil": 2024,
+        "miktar": 741952
+      }
+    ],
+    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 23 Aralık 2025 sürümü)",
+    "kaynak_link": "https://www.fao.org/faostat/en/#data/QCL",
+    "arastirma_tarihi": "2026-12-06"
+  }
 }
