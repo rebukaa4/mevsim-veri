@@ -103,6 +103,12 @@ class AyristiriciTestleri(unittest.TestCase):
         with self.assertRaises(K.KaynakHatasi):
             K.hks_ayristir(200, b"<html></html>")
 
+    def test_hks_tek_haneli_gun(self):
+        # Site ay başında günü sıfırsız yazar: "(4.12.2026 Tarihli Veriler ...)".
+        govde = oku("hks_ilk_sayfa.html").replace(b"(27.11.2026 Tarihli", b"(4.12.2026 Tarihli")
+        self.assertIn(b"(4.12.2026 Tarihli", govde)
+        self.assertEqual(K.hks_ayristir(200, govde).tarih, "2026-12-04")
+
     def test_resmi_gazete_windows_1254_ve_anahtar_kelime(self):
         kal = AYAR["resmi_gazete"]["anahtar_kaliplar"]
         b = K.rg_ayristir(date(2026, 9, 16), 200, oku("resmi_gazete_20260916.htm"))
@@ -302,7 +308,7 @@ class SahteGitHub:
 
     def pr_ac(self, kimlik, yol, icerik, baslik, govde_uret):
         self.prler.append((kimlik, yol, icerik, govde_uret("kontrol")))
-        return 100 + len(self.prler)
+        return "pr", 100 + len(self.prler)
 
     def issue_ac(self, baslik, govde):
         self.issuelar.append((baslik, govde))
@@ -409,6 +415,25 @@ class AkisTestleri(unittest.TestCase):
         once = len(gh.prler)
         self.calis(bugun=date(2027, 4, 13), gh=gh, tek="yok")      # ertesi gün: aynı öneri yeniden açılmaz
         self.assertEqual([p[0] for p in gh.prler[once:]].count("kiraz_erken_ege_2027"), 0)
+
+    def test_pr_acilamazsa_issue_olarak_kaydedilir(self):
+        # GitHub, Actions'ın Pull Request açmasına izin vermiyorsa öneri Issue olarak açılır.
+        class IssueyeDusen(SahteGitHub):
+            def pr_ac(self, kimlik, yol, icerik, baslik, govde_uret):
+                self.issuelar.append((baslik, govde_uret("kontrol")))
+                return "issue", 300 + len(self.issuelar)
+
+        self._kiraz_gozlemi()
+        gh = IssueyeDusen()
+        r = self.calis(bugun=date(2027, 4, 12), gh=gh, tek="yok")
+        acilan = [a for a in r["oneriler"]["acilan"] if a["id"] == "kiraz_erken_ege_2027"]
+        self.assertEqual(len(acilan), 1)
+        self.assertIn("issue", acilan[0])
+        self.assertNotIn("pr", acilan[0])
+        self.assertEqual(r["oneriler"]["hata"], [])
+        once = len(gh.issuelar)
+        self.calis(bugun=date(2027, 4, 13), gh=gh, tek="yok")      # ertesi gün yeniden açılmaz
+        self.assertEqual(len(gh.issuelar), once)
 
     def test_github_ta_onceden_varsa_acilmaz(self):
         self._kiraz_gozlemi()

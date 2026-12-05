@@ -369,7 +369,14 @@ class GitHub:
         iss = self._calis("gh", "issue", "list", "--state", "all", "--search", f"{kimlik} in:title", "--json", "number,title")
         return any(kimlik in i["title"] for i in json.loads(iss or "[]"))
 
-    def pr_ac(self, kimlik: str, dosya_yolu: str, icerik: dict, baslik: str, govde_uret) -> int:
+    def pr_ac(self, kimlik: str, dosya_yolu: str, icerik: dict, baslik: str, govde_uret) -> tuple[str, int]:
+        """Öneriyi açar; ("pr", no) ya da ("issue", no) döndürür.
+
+        GitHub, depo ayarı izin vermiyorsa Actions'ın Pull Request açmasını reddeder
+        ("not permitted to create or approve pull requests"). O durumda öneri dalı yine
+        gönderilir ve aynı başlık ve metinle bir Issue açılır; Issue, dalı tek tıkla
+        Pull Request'e çeviren bağlantıyı taşır. Depo güvenlik ayarı değiştirilmez.
+        """
         dal = f"oneri/{kimlik}"
         self._calis("git", "fetch", "--quiet", "origin", "main")
         gecici = Path(tempfile.mkdtemp(prefix="oneri_"))
@@ -385,16 +392,31 @@ class GitHub:
                 raise RuntimeError(kontrol)
             self._calis("git", *BOT, "add", dosya_yolu, cwd=agac)
             self._calis("git", *BOT, "commit", "--quiet", "-m", f"Öneri: {baslik}\n\nToplayıcı kuralı, kimlik {kimlik}.", cwd=agac)
-            self._calis("git", "push", "--quiet", "origin", f"{dal}:{dal}", cwd=agac)
+            # oneri/* dalları yalnızca toplayıcıya aittir; yarım kalmış önceki denemenin dalı üzerine yazılır.
+            self._calis("git", "push", "--quiet", "--force", "origin", f"{dal}:{dal}", cwd=agac)
             govde = gecici / "govde.md"
-            govde.write_text(govde_uret(kontrol), encoding="utf-8")
-            url = self._calis("gh", "pr", "create", "--base", "main", "--head", dal, "--title", f"Öneri: {baslik} [{kimlik}]",
-                              "--body-file", str(govde)).strip()
+            metin = govde_uret(kontrol)
+            govde.write_text(metin, encoding="utf-8")
+            tam_baslik = f"Öneri: {baslik} [{kimlik}]"
+            try:
+                url = self._calis("gh", "pr", "create", "--base", "main", "--head", dal, "--title", tam_baslik,
+                                  "--body-file", str(govde)).strip()
+            except RuntimeError as e:
+                if "not permitted to create" not in str(e):
+                    raise
+                depo = self._calis("gh", "repo", "view", "--json", "nameWithOwner", "-q", ".nameWithOwner").strip()
+                ek = ("\n\n---\n**Bu öneri bir Pull Request olarak açılamadı** (GitHub, otomatik işlerin Pull Request "
+                      "açmasına bu depoda izin vermiyor). Önerilen not dosyası "
+                      f"`{dal}` dalında hazır duruyor.\n\n"
+                      f"- Kabul etmek için: [dalı Pull Request'e çevir](https://github.com/{depo}/compare/main...{dal}?expand=1) "
+                      "ve birleştir (ya da Claude'dan yapmasını iste).\n"
+                      "- Reddetmek için: bu kaydı kapat.")
+                return "issue", self.issue_ac(tam_baslik, metin + ek)
             try:
                 self._calis("gh", "workflow", "run", "pr_kontrol.yml", "--ref", dal)
             except RuntimeError:
                 pass
-            return int(url.rstrip("/").split("/")[-1])
+            return "pr", int(url.rstrip("/").split("/")[-1])
         finally:
             subprocess.run(["git", "worktree", "remove", "--force", str(agac)], cwd=self.kok, capture_output=True)
             shutil.rmtree(gecici, ignore_errors=True)
@@ -527,9 +549,9 @@ def calistir(durum_dizini: Path, kuru: bool, tek_kaynak: str | None, bugun: date
                 oneriler[kimlik] = {"tur": "pr", "no": None, "tarih": bugun.isoformat(), "not": "GitHub'da önceden vardı"}
                 rapor["oneriler"]["zaten_var"].append(kimlik)
                 continue
-            no = github.pr_ac(kimlik, yol, nt, baslik, lambda k, g=b["govde"]: g.replace(KONTROL, k))
-            oneriler[kimlik] = {"tur": "pr", "no": no, "tarih": bugun.isoformat(), "kural": b["kural"], "urun_id": b["urun_id"]}
-            rapor["oneriler"]["acilan"].append({"id": kimlik, "pr": no})
+            tur, no = github.pr_ac(kimlik, yol, nt, baslik, lambda k, g=b["govde"]: g.replace(KONTROL, k))
+            oneriler[kimlik] = {"tur": tur, "no": no, "tarih": bugun.isoformat(), "kural": b["kural"], "urun_id": b["urun_id"]}
+            rapor["oneriler"]["acilan"].append({"id": kimlik, tur: no})
         except Exception as e:
             rapor["oneriler"]["hata"].append(f"{kimlik}: {e}"[:400])
             kalan[kimlik] = b                                  # açılamadıysa yarın yeniden denenir
