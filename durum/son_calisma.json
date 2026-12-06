@@ -1,5 +1,5 @@
 {
- "calisma_zamani": "2026-12-06T01:05:02+03:00",
+ "calisma_zamani": "2026-12-06T15:26:15+03:00",
  "bugun": "2026-12-06",
  "kuru": false,
  "kaynaklar": {
@@ -12,17 +12,11 @@
      "http": 204,
      "bayt": 0,
      "satir": 0
-    },
-    {
-     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-12-05",
-     "http": 204,
-     "bayt": 0,
-     "satir": 0
     }
    ],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-12-06T01:05:02+03:00",
+   "son_basarili": "2026-12-06T15:26:15+03:00",
    "eslesmeyen": []
   },
   "izmir_balik": {
@@ -34,17 +28,11 @@
      "http": 204,
      "bayt": 0,
      "satir": 0
-    },
-    {
-     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/balik/2026-12-05",
-     "http": 204,
-     "bayt": 0,
-     "satir": 0
     }
    ],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-12-06T01:05:02+03:00",
+   "son_basarili": "2026-12-06T15:26:15+03:00",
    "eslesmeyen": []
   },
   "hks": {
@@ -61,7 +49,7 @@
    ],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-12-06T01:05:02+03:00",
+   "son_basarili": "2026-12-06T15:26:15+03:00",
    "eslesmeyen": []
   },
   "konya": {
@@ -78,23 +66,16 @@
    ],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-12-06T01:05:02+03:00",
+   "son_basarili": "2026-12-06T15:26:15+03:00",
    "eslesmeyen": []
   },
   "resmi_gazete": {
    "ad": "Resmî Gazete günlük fihrist",
    "durum": "basarili",
-   "istekler": [
-    {
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261206.htm",
-     "http": 200,
-     "bayt": 6702,
-     "satir": 5
-    }
-   ],
+   "istekler": [],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-12-06T01:05:02+03:00"
+   "son_basarili": "2026-12-06T15:26:15+03:00"
   }
  },
  "eslesmeyen_adlar": {},
@@ -109,6 +90,6 @@
   "suresi_doldu": [],
   "hata": []
  },
- "son_basarili_calisma": "2026-12-06T01:05:02+03:00",
- "onceki_basarili_calisma": "2026-12-05T23:55:29+03:00"
+ "son_basarili_calisma": "2026-12-06T15:26:15+03:00",
+ "onceki_basarili_calisma": "2026-12-06T01:05:02+03:00"
 }
