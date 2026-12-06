@@ -45,13 +45,13 @@
       "kapsam_turu": "deniz",
       "kapsam_id": "ege",
       "donem_turu": "av",
-      "bas": "02-16",
+      "bas": "03-15",
       "bit": "04-30",
       "kaynak_adi": "Kınacıgil ve ark. (ed.) 2017, İzmir Balıkçılığı (Akyol, İzmir Körfezi balıklarının av takvimi), İzmir Büyükşehir Belediyesi; Ticari Amaçlı Su Ürünleri Avcılığı Tebliği (No 2024/20), Resmî Gazete 11.08.2024, madde 21",
       "kaynak_link": "https://www.izmir.bel.tr:443/YuklenenDosyalar/Yayinlar/0_08022018_053047_izmir-balikciligi.pdf",
-      "arastirma_tarihi": "2026-11-27",
+      "arastirma_tarihi": "2026-12-06",
       "guven": "akademik",
-      "not": "Dil avı 1 Ocak – 15 Şubat arasında yasaktır; bu ilkbahar av dönemidir."
+      "not": "Dil avı 1 Şubat – 14 Mart arasında yasaktır (2026/25 sayılı tebliğle değişti); bu ilkbahar av dönemidir."
     },
     {
       "id": "dil__ege__av__2",
@@ -84,13 +84,13 @@
       "kapsam_turu": "deniz",
       "kapsam_id": "akdeniz",
       "donem_turu": "av",
-      "bas": "02-16",
+      "bas": "03-15",
       "bit": "04-14",
-      "kaynak_adi": "6/1 Numaralı Ticari Amaçlı Su Ürünleri Avcılığı Tebliği (No 2024/20), RG 11.08.2024/32629",
-      "kaynak_link": "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-3.htm",
-      "arastirma_tarihi": "2026-11-28",
+      "kaynak_adi": "6/1 Numaralı Ticari Amaçlı Su Ürünleri Avcılığı Tebliği (No 2024/20), RG 11.08.2024/32629; 2026/25 sayılı değişiklik tebliği, RG 16.09.2026/33372, madde 11",
+      "kaynak_link": "https://www.resmigazete.gov.tr/eskiler/2026/09/20260916-4.pdf",
+      "arastirma_tarihi": "2026-12-06",
       "guven": "tahmini",
-      "not": "Dil balığı av yasağının bittiği 16 Şubat'tan nisan ortasına kadar yeniden avlanır."
+      "not": "Dil balığı av yasağının bittiği 15 Mart'tan nisan ortasına kadar yeniden avlanır."
     }
   ],
   "secim_ipuclari": [

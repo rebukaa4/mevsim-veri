@@ -1243,13 +1243,14 @@
    "kapsam_turu": "deniz",
    "kapsam_id": "akdeniz",
    "donem_turu": "av",
-   "bas": "02-16",
+   "bas": "03-15",
    "bit": "04-14",
    "guven": "tahmini",
    "kesinlik": "gün düzeyi (yasal)",
-   "kaynak_adi": "6/1 Numaralı Ticari Amaçlı Su Ürünleri Avcılığı Tebliği (No 2024/20), RG 11.08.2024/32629",
-   "kaynak_link": "https://www.resmigazete.gov.tr/eskiler/2024/08/20240811-3.htm",
-   "not": "Dil balığı av yasağının bittiği 16 Şubat'tan nisan ortasına kadar yeniden avlanır."
+   "kaynak_adi": "6/1 Numaralı Ticari Amaçlı Su Ürünleri Avcılığı Tebliği (No 2024/20), RG 11.08.2024/32629; 2026/25 sayılı değişiklik tebliği, RG 16.09.2026/33372, madde 11",
+   "kaynak_link": "https://www.resmigazete.gov.tr/eskiler/2026/09/20260916-4.pdf",
+   "not": "Dil balığı av yasağının bittiği 15 Mart'tan nisan ortasına kadar yeniden avlanır.",
+   "arastirma_tarihi": "2026-12-06"
   },
   {
    "urun_id": "kalamar",

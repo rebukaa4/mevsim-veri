@@ -496,12 +496,11 @@
    "donem_turu": "pazar_yogun",
    "bas": "06-16",
    "bit": "10-31",
-   "guven": "tahmini",
-   "kaynaklar": [
-    "K-HAL1"
-   ],
-   "teblig_maddesi": null,
-   "not": "Halde yalnızca bu dönemde satılıyor; Bornova Kınalı Bamyası ile aynı dönem."
+   "guven": "resmi",
+   "not": "Bornova bamyası Haziran'ın ikinci yarısından Ekim'de havalar serinleyene kadar toplanır.",
+   "kaynak_adi": "Türk Patent coğrafi işaret tescili: Bornova Kınalı Bamyası (No 581) — İzmir ili için",
+   "kaynak_link": "https://ci.turkpatent.gov.tr/files/legacy/GeographicalSigns/4e6340e8-fe56-4021-96cc-e998312e868f.pdf",
+   "arastirma_tarihi": "2026-12-06"
   },
   {
    "tablo_satiri": 160,
@@ -1877,7 +1876,7 @@
    "kapsam_turu": "deniz",
    "kapsam_id": "ege",
    "donem_turu": "av",
-   "bas": "02-16",
+   "bas": "03-15",
    "bit": "04-30",
    "guven": "akademik",
    "kaynaklar": [
@@ -1885,7 +1884,8 @@
     "K-R4"
    ],
    "teblig_maddesi": "21",
-   "not": "Dil avı 1 Ocak – 15 Şubat arasında yasaktır; bu ilkbahar av dönemidir."
+   "not": "Dil avı 1 Şubat – 14 Mart arasında yasaktır (2026/25 sayılı tebliğle değişti); bu ilkbahar av dönemidir.",
+   "arastirma_tarihi": "2026-12-06"
   },
   {
    "tablo_satiri": 281,
@@ -2067,13 +2067,11 @@
    "donem_turu": "av",
    "bas": "11-01",
    "bit": "04-30",
-   "guven": "tahmini",
-   "kaynaklar": [
-    "K-H33",
-    "K-A5"
-   ],
-   "teblig_maddesi": null,
-   "not": "Habere göre 1 Mayıs – 31 Ekim arası toplama yasak; resmî metinden doğrulanmadı."
+   "guven": "resmi",
+   "not": "Deniz kestanesi avı 1 Mayıs – 31 Ekim arasında yasaktır; av dönemi Kasım–Nisan'dır.",
+   "kaynak_adi": "6/1 Numaralı Ticari Amaçlı Su Ürünleri Avcılığı Tebliğinde değişiklik (Tebliğ No 2026/25), Resmî Gazete 16.09.2026, sayı 33372, madde 13",
+   "kaynak_link": "https://www.resmigazete.gov.tr/eskiler/2026/09/20260916-4.pdf",
+   "arastirma_tarihi": "2026-12-06"
   },
   {
    "tablo_satiri": 303,

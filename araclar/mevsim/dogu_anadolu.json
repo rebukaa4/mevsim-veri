@@ -777,11 +777,12 @@
       "donem_turu": "hasat",
       "bas": "09-01",
       "bit": "10-31",
-      "guven": "tahmini",
+      "guven": "resmi",
       "kesinlik": "ay düzeyi",
-      "kaynak_adi": "Türk Patent coğrafi işaret tescili: Akçadağ Armudu (No 1609) + Malatya Büyükşehir Belediyesi hal fiyatları (48 tarih, Aralık 2024 – Kasım 2026)",
-      "kaynak_link": "https://ci.turkpatent.gov.tr/files/legacy/GeographicalSigns/d4d5344a-919b-4f62-994c-749d5640849f.pdf",
-      "not": "Bölgenin armudu Eylül–Ekim'de toplanır."
+      "kaynak_adi": "Kayısı Araştırma Enstitüsü (Malatya), Çiftçi Eğitim Serisi çeşit broşürleri: Limon Armudu (2021/10) ve Hacıhamza Armudu (2019/006) — Malatya ili için (enstitü sitesindeki dosyalar açılmadığı için İnternet Arşivi kopyasından okundu)",
+      "kaynak_link": "https://web.archive.org/web/20220308170004/https://arastirma.tarimorman.gov.tr/kayisi/Belgeler/TescilliCesitler/Armut/limon.pdf",
+      "not": "Bölgenin armudu Eylül–Ekim'de toplanır.",
+      "arastirma_tarihi": "2026-12-06"
     },
     {
       "urun_id": "armut",
@@ -853,13 +854,14 @@
       "kapsam_turu": "bolge",
       "kapsam_id": "dogu_anadolu",
       "donem_turu": "pazar_yogun",
-      "bas": "10-01",
-      "bit": "10-31",
-      "guven": "tahmini",
+      "bas": "09-30",
+      "bit": "10-30",
+      "guven": "akademik",
       "kesinlik": "ay düzeyi",
-      "kaynak_adi": "Malatya Büyükşehir Belediyesi hal fiyatları (48 tarih, Aralık 2024 – Kasım 2026)",
-      "kaynak_link": "https://www.malatya.bel.tr/sayfa/hal-fiyatlari-2026",
-      "not": "Alıç Ekim'de pazara gelir."
+      "kaynak_adi": "Bektaş, Bükücü, Özcan & Sütyemez 2017, Türk Tarım ve Doğa Bilimleri Dergisi 4(4):484–490 (Malatya Akçadağ ve Hekimhan)",
+      "kaynak_link": "https://dergipark.org.tr/en/download/article-file/354931",
+      "not": "Alıç Eylül sonundan Ekim sonuna kadar toplanıp pazara gelir.",
+      "arastirma_tarihi": "2026-12-06"
     },
     {
       "urun_id": "mandalina",
