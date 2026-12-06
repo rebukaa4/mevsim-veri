@@ -66,13 +66,13 @@
       "kapsam_turu": "bolge",
       "kapsam_id": "ic_anadolu",
       "donem_turu": "hasat",
-      "bas": "10-15",
+      "bas": "10-01",
       "bit": "02-28",
-      "kaynak_adi": "NTV, \"Günün ilk ışıklarıyla topraktan sökülüyor, kış boyunca sofraları süslüyor\" (05.12.2025) + Türk Patent coğrafi işaret tescili: Ereğli Siyah Havucu (No 216) + Ankara Büyükşehir Belediyesi hal fiyatları (12 tarih, Aralık 2025 – Kasım 2026)",
-      "kaynak_link": "https://www.ntv.com.tr/galeri/yerel-haberler/gunun-ilk-isiklariyla-topraktan-sokuluyor-kis-boyunca-sofralari-susluyor-1701801",
-      "arastirma_tarihi": "2026-11-28",
-      "guven": "tahmini",
-      "not": "Beypazarı ve Konya havucu Ekim ortasından kış sonuna kadar sökülür."
+      "kaynak_adi": "Tatlıdil 2000, Tarım Bilimleri Dergisi (Ankara Üniversitesi) 6(2):38–44 (Beypazarı)",
+      "kaynak_link": "https://dergipark.org.tr/tr/download/article-file/1721181",
+      "arastirma_tarihi": "2026-12-06",
+      "guven": "akademik",
+      "not": "Beypazarı havucu Ekim'den Şubat sonuna kadar sökülür."
     },
     {
       "id": "havuc__ic_anadolu__depo__1",

@@ -207,7 +207,7 @@ def mevsim_satirlari_oku(klasor: Path, ortak: Path, hatalar: list) -> dict:
                 ad = "; ".join(adlar)
                 link = next((kaynaklar[k]["link"] for k in s["kaynaklar"] if k in kaynaklar and kaynaklar[k]["link"]), None)
             sonuc[s["urun_id"]].append({**s, "kaynak_adi": ad, "kaynak_link": link,
-                                        "arastirma_tarihi": veri["arastirma_tarihi"]})
+                                        "arastirma_tarihi": s.get("arastirma_tarihi", veri["arastirma_tarihi"])})
     return sonuc
 
 

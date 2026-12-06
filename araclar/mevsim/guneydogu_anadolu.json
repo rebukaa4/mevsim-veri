@@ -88,11 +88,12 @@
       "donem_turu": "hasat",
       "bas": "06-01",
       "bit": "10-31",
-      "guven": "tahmini",
+      "guven": "resmi",
       "kesinlik": "ay düzeyi",
-      "kaynak_adi": "Türk Patent coğrafi işaret tescili: Nizip Patlıcanı (No 595) + Türk Patent coğrafi işaret tescili: Birecik Patlıcanı (No 217) + Türk Patent coğrafi işaret tescili: Antep Kuruluk Patlıcanı (Gaziantep Kuru Patlıcanı) (No 376) + Gaziantep Büyükşehir Belediyesi hal rayiç fiyatları (47 tarih, Aralık 2024 – Kasım 2026) + Şanlıurfa Büyükşehir Belediyesi hal fiyatları (19 tarih, Mayıs 2025 ve Mart – Kasım 2026)",
-      "kaynak_link": "https://ci.turkpatent.gov.tr/files/legacy/GeographicalSigns/9773086e-416f-4460-9dad-3ba4ca871bd5.pdf",
-      "not": "Yerel tarla patlıcanı Haziran başından Ekim sonuna kadar bol; Ağustos–Eylül kurutmalık patlıcan zamanıdır."
+      "kaynak_adi": "Şırnak İl Tarım ve Orman Müdürlüğü, Şırnak Hasat Takvimi — Şırnak ili için + GAP Tarımsal Araştırma Enstitüsü (Şanlıurfa), Yerel Çeşitlerimiz: Tophan ve Zabaran patlıcanları — Şanlıurfa ve Kilis için",
+      "kaynak_link": "https://sirnak.tarimorman.gov.tr/Belgeler/%C5%9EIRNAK%20HASAT%20TAKV%C4%B0M%C4%B0-.pdf",
+      "not": "Yerel tarla patlıcanı Haziran başından Ekim sonuna kadar bol; Ağustos–Eylül kurutmalık patlıcan zamanıdır.",
+      "arastirma_tarihi": "2026-12-06"
     },
     {
       "urun_id": "sakiz_kabak",

@@ -62,11 +62,12 @@
    "donem_turu": "hasat",
    "bas": "08-01",
    "bit": "10-31",
-   "guven": "tahmini",
+   "guven": "resmi",
    "kesinlik": "ay düzeyi",
-   "kaynak_adi": "Türk Patent coğrafi işaret tescili: Yenice Kırmızı Biberi (No 692) + Türk Patent coğrafi işaret tescili: Çukurören Biberi (No 520) + İBB Ürün Bazlı Hal Tonajları Veri Seti (2023; 2024 ve 2025 Bayrampaşa Hali)",
-   "kaynak_link": "https://ci.turkpatent.gov.tr/files/legacy/GeographicalSigns/578a752a-9e7a-4c01-bf34-32a4a4118487.pdf",
-   "not": "Kırmızı kapya biber Marmara'da Ağustos'tan ilk dona kadar bol."
+   "kaynak_adi": "Türk Patent coğrafi işaret tescili: Çukurören Biberi (No 520) — Bilecik ili için + Türk Patent coğrafi işaret tescili: Yenice Kırmızı Biberi (No 692) — Çanakkale ili için",
+   "kaynak_link": "https://ci.turkpatent.gov.tr/files/legacy/GeographicalSigns/129b3f23-3383-418e-aca7-2bfe6a9bc7f3.pdf",
+   "not": "Kırmızı kapya biber Marmara'da Ağustos'tan ilk dona kadar bol.",
+   "arastirma_tarihi": "2026-12-06"
   },
   {
    "urun_id": "patlican",
@@ -621,11 +622,12 @@
    "donem_turu": "hasat",
    "bas": "05-01",
    "bit": "06-30",
-   "guven": "tahmini",
+   "guven": "resmi",
    "kesinlik": "ay düzeyi",
-   "kaynak_adi": "Türk Patent coğrafi işaret tescili: Tekirdağ Yapıncak Salamura Asma Yaprağı (No 584) + İBB Ürün Bazlı Hal Tonajları Veri Seti (2023; 2024 ve 2025 Bayrampaşa Hali)",
+   "kaynak_adi": "Türk Patent coğrafi işaret tescili: Tekirdağ Yapıncak Salamura Asma Yaprağı (No 584) — Tekirdağ ili için",
    "kaynak_link": "https://ci.turkpatent.gov.tr/files/legacy/GeographicalSigns/c40981b1-9695-4c47-b632-aab6a08c8ce3.pdf",
-   "not": "Taze asma yaprağı Mayıs–Haziran'da toplanır."
+   "not": "Taze asma yaprağı Mayıs–Haziran'da toplanır.",
+   "arastirma_tarihi": "2026-12-06"
   },
   {
    "urun_id": "cilek",

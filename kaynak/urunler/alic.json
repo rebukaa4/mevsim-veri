@@ -34,13 +34,13 @@
       "kapsam_turu": "bolge",
       "kapsam_id": "dogu_anadolu",
       "donem_turu": "pazar_yogun",
-      "bas": "10-01",
-      "bit": "10-31",
-      "kaynak_adi": "Malatya Büyükşehir Belediyesi hal fiyatları (48 tarih, Aralık 2024 – Kasım 2026)",
-      "kaynak_link": "https://www.malatya.bel.tr/sayfa/hal-fiyatlari-2026",
-      "arastirma_tarihi": "2026-11-28",
-      "guven": "tahmini",
-      "not": "Alıç Ekim'de pazara gelir."
+      "bas": "09-30",
+      "bit": "10-30",
+      "kaynak_adi": "Bektaş, Bükücü, Özcan & Sütyemez 2017, Türk Tarım ve Doğa Bilimleri Dergisi 4(4):484–490 (Malatya Akçadağ ve Hekimhan)",
+      "kaynak_link": "https://dergipark.org.tr/en/download/article-file/354931",
+      "arastirma_tarihi": "2026-12-06",
+      "guven": "akademik",
+      "not": "Alıç Eylül sonundan Ekim sonuna kadar toplanıp pazara gelir."
     }
   ],
   "secim_ipuclari": [

@@ -47,11 +47,11 @@
       "donem_turu": "pazar_yogun",
       "bas": "06-16",
       "bit": "10-31",
-      "kaynak_adi": "İzmir Büyükşehir Belediyesi, sebze-meyve hal fiyatları açık verisi (2019, 2021–2024)",
-      "kaynak_link": "https://acikveri.bizizmir.com/dataset/sebze-ve-meyve-hal-fiyatlari",
-      "arastirma_tarihi": "2026-11-27",
-      "guven": "tahmini",
-      "not": "Halde yalnızca bu dönemde satılıyor; Bornova Kınalı Bamyası ile aynı dönem."
+      "kaynak_adi": "Türk Patent coğrafi işaret tescili: Bornova Kınalı Bamyası (No 581) — İzmir ili için",
+      "kaynak_link": "https://ci.turkpatent.gov.tr/files/legacy/GeographicalSigns/4e6340e8-fe56-4021-96cc-e998312e868f.pdf",
+      "arastirma_tarihi": "2026-12-06",
+      "guven": "resmi",
+      "not": "Bornova bamyası Haziran'ın ikinci yarısından Ekim'de havalar serinleyene kadar toplanır."
     },
     {
       "id": "bamya__akdeniz__pazar_yogun__1",
