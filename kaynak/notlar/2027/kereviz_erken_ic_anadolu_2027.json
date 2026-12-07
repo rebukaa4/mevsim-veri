@@ -1,0 +1,15 @@
+{
+ "id": "kereviz_erken_ic_anadolu_2027",
+ "urun_id": "kereviz",
+ "kapsam_turu": "bolge",
+ "kapsam_id": "ic_anadolu",
+ "sinyal_turu": "hal",
+ "baslik": "Kereviz (kök) Konya halinde takvimden erken görüldü",
+ "metin": "Kereviz (kök), 26 Kasım tarihinden bu yana Konya halinde 4 pazar gününde listelendi. Takvimde İç Anadolu'daki pazarda yoğun bulunma dönemi 1 Ocak tarihinde başlıyor. Bu, sezonun erken başladığını göstermez: ürün seradan, başka bölgeden, depodan ya da yurt dışından gelmiş olabilir.",
+ "gecerlilik_bas": "2026-12-07",
+ "gecerlilik_bit": "2026-12-31",
+ "kaynak_adi": "Konya Büyükşehir Belediyesi meyve-sebze hali listesi",
+ "kaynak_link": "https://www.konya.bel.tr/hal-fiyatlari",
+ "onay_tarihi": "2026-12-07",
+ "bildirimde_goster": false
+}
