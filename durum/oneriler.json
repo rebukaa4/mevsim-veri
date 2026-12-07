@@ -12,5 +12,12 @@
   "tarih": "2026-12-05",
   "kural": "uzadi",
   "urun_id": "uzum"
+ },
+ "kereviz_erken_ic_anadolu_2027": {
+  "tur": "issue",
+  "no": 19,
+  "tarih": "2026-12-07",
+  "kural": "erken",
+  "urun_id": "kereviz"
  }
 }
