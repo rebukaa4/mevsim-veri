@@ -19,5 +19,12 @@
   "tarih": "2026-12-07",
   "kural": "erken",
   "urun_id": "kereviz"
+ },
+ "midye_yok_ege_2026": {
+  "tur": "issue",
+  "no": 20,
+  "tarih": "2026-12-09",
+  "kural": "yok",
+  "urun_id": "midye"
  }
 }

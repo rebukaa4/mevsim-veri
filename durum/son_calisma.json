@@ -1,6 +1,6 @@
 {
- "calisma_zamani": "2026-12-08T17:48:50+03:00",
- "bugun": "2026-12-08",
+ "calisma_zamani": "2026-12-09T20:13:34+03:00",
+ "bugun": "2026-12-09",
  "kuru": false,
  "kaynaklar": {
   "izmir_sebze_meyve": {
@@ -8,15 +8,15 @@
    "durum": "basarili",
    "istekler": [
     {
-     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-12-08",
+     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-12-09",
      "http": 200,
-     "bayt": 17978,
+     "bayt": 17976,
      "satir": 84
     }
    ],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-12-08T17:48:50+03:00",
+   "son_basarili": "2026-12-09T20:13:34+03:00",
    "eslesmeyen": []
   },
   "izmir_balik": {
@@ -24,32 +24,39 @@
    "durum": "basarili",
    "istekler": [
     {
-     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/balik/2026-12-08",
+     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/balik/2026-12-09",
      "http": 204,
      "bayt": 0,
      "satir": 0
     },
     {
-     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/balik/2026-12-07",
+     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/balik/2026-12-08",
      "http": 200,
-     "bayt": 13248,
-     "satir": 60
+     "bayt": 14529,
+     "satir": 66
     }
    ],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-12-08T17:48:50+03:00",
-   "eslesmeyen": [
-    "SUDAK (TATLI) #TATLI"
-   ]
+   "son_basarili": "2026-12-09T20:13:34+03:00",
+   "eslesmeyen": []
   },
   "hks": {
    "ad": "Hal Kayıt Sistemi (Ticaret Bakanlığı), yalnızca ilk sayfa",
-   "durum": "hata",
-   "istekler": [],
-   "hata": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-   "ardisik_hata": 2,
-   "son_basarili": "2026-12-06T15:26:15+03:00"
+   "durum": "basarili",
+   "istekler": [
+    {
+     "url": "https://www.hal.gov.tr/Sayfalar/FiyatDetaylari.aspx",
+     "http": 200,
+     "bayt": 64534,
+     "satir": 8,
+     "veri_tarihi": "2026-12-08"
+    }
+   ],
+   "hata": null,
+   "ardisik_hata": 0,
+   "son_basarili": "2026-12-09T20:13:34+03:00",
+   "eslesmeyen": []
   },
   "konya": {
    "ad": "Konya BB meyve-sebze hali",
@@ -65,7 +72,7 @@
    ],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-12-08T17:48:50+03:00",
+   "son_basarili": "2026-12-09T20:13:34+03:00",
    "eslesmeyen": []
   },
   "resmi_gazete": {
@@ -73,24 +80,25 @@
    "durum": "basarili",
    "istekler": [
     {
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261208.htm",
+     "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209.htm",
      "http": 200,
-     "bayt": 7224,
+     "bayt": 8034,
      "satir": 6
     }
    ],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-12-08T17:48:50+03:00"
+   "son_basarili": "2026-12-09T20:13:34+03:00"
   }
  },
- "eslesmeyen_adlar": {
-  "izmir_balik": [
-   "SUDAK (TATLI) #TATLI"
-  ]
- },
+ "eslesmeyen_adlar": {},
  "oneriler": {
-  "acilan": [],
+  "acilan": [
+   {
+    "id": "midye_yok_ege_2026",
+    "issue": 20
+   }
+  ],
   "zaten_var": [
    "borulce_uzadi_ege_2026",
    "uzum_uzadi_ege_2026",
@@ -101,6 +109,6 @@
   "suresi_doldu": [],
   "hata": []
  },
- "son_basarili_calisma": "2026-12-08T17:48:50+03:00",
- "onceki_basarili_calisma": "2026-12-07T17:01:53+03:00"
+ "son_basarili_calisma": "2026-12-09T20:13:34+03:00",
+ "onceki_basarili_calisma": "2026-12-08T17:48:50+03:00"
 }
