@@ -1,0 +1,15 @@
+{
+ "id": "midye_yok_ege_2026",
+ "urun_id": "midye",
+ "kapsam_turu": "deniz",
+ "kapsam_id": "ege",
+ "sinyal_turu": "hal",
+ "baslik": "Midye (kara midye) bu yıl İzmir balık halinde henüz görünmedi",
+ "metin": "Takvimde Ege Denizi'ndeki av dönemi 1 Temmuz tarihinde başladı, ama midye (kara midye) o günden bu yana (6 pazar günü) İzmir balık halinde listelenmedi. Bu, sezonun geciktiğini kesin göstermez: ürün semt pazarına halden geçmeden gelebilir ya da hal listesine yazılmamış olabilir. İzmir balık haline başka denizlerden de balık gelir; hal listesi balığın hangi denizden geldiğini ayırmaz.",
+ "gecerlilik_bas": "2026-12-09",
+ "gecerlilik_bit": "2027-02-07",
+ "kaynak_adi": "İzmir Büyükşehir Belediyesi Açık Veri Portalı, balık hal bülteni (CC BY 4.0)",
+ "kaynak_link": "https://acikveri.bizizmir.com/dataset/balik-hal-fiyatlari",
+ "onay_tarihi": "2026-12-09",
+ "bildirimde_goster": false
+}
