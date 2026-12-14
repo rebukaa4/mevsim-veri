@@ -26,5 +26,12 @@
   "tarih": "2026-12-09",
   "kural": "yok",
   "urun_id": "midye"
+ },
+ "yerelmasi_yok_ic_anadolu_2026": {
+  "tur": "issue",
+  "no": 21,
+  "tarih": "2026-12-14",
+  "kural": "yok",
+  "urun_id": "yerelmasi"
  }
 }
