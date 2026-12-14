@@ -1,0 +1,15 @@
+{
+ "id": "yerelmasi_yok_ic_anadolu_2026",
+ "urun_id": "yerelmasi",
+ "kapsam_turu": "bolge",
+ "kapsam_id": "ic_anadolu",
+ "sinyal_turu": "hal",
+ "baslik": "Yerelması bu yıl Konya halinde henüz görünmedi",
+ "metin": "Takvimde İç Anadolu'daki pazarda yoğun bulunma dönemi 1 Kasım tarihinde başladı, ama yerelması o günden bu yana (6 pazar günü) Konya halinde listelenmedi. Bu, sezonun geciktiğini kesin göstermez: ürün semt pazarına halden geçmeden gelebilir ya da hal listesine yazılmamış olabilir.",
+ "gecerlilik_bas": "2026-12-14",
+ "gecerlilik_bit": "2027-02-12",
+ "kaynak_adi": "Konya Büyükşehir Belediyesi meyve-sebze hali listesi",
+ "kaynak_link": "https://www.konya.bel.tr/hal-fiyatlari",
+ "onay_tarihi": "2026-12-14",
+ "bildirimde_goster": false
+}
