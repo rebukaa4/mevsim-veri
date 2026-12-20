@@ -1,14 +1,14 @@
 # Toplayıcı durumu
 
-Son çalışma: **2026-12-19T12:33:58+03:00** (Türkiye saati)
+Son çalışma: **2026-12-20T12:41:14+03:00** (Türkiye saati)
 
 | Kaynak | Durum | İstekler (HTTP, satır) | Üst üste hata |
 |---|---|---|---|
-| İzmir BB sebze-meyve hali | ✅ okundu | 204, 0 | 0 |
+| İzmir BB sebze-meyve hali | ✅ okundu | 204, 0; 204, 0 | 0 |
 | İzmir BB balık hali | ✅ okundu | 204, 0; 204, 0 | 0 |
 | Hal Kayıt Sistemi (Ticaret Bakanlığı), yalnızca ilk sayfa | ✅ okundu | 200, 8 | 0 |
 | Konya BB meyve-sebze hali | ✅ okundu | 200, 86 | 0 |
-| Resmî Gazete günlük fihrist | ✅ okundu | 200, 11 | 0 |
+| Resmî Gazete günlük fihrist | ✅ okundu | 200, 6 | 0 |
 
 ## Öneriler
 - Yeni açılan: yok
