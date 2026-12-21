@@ -1,0 +1,15 @@
+{
+ "id": "pazi_uzadi_ic_anadolu_2026",
+ "urun_id": "pazi",
+ "kapsam_turu": "bolge",
+ "kapsam_id": "ic_anadolu",
+ "sinyal_turu": "hal",
+ "baslik": "Pazı takvim bittikten sonra da Konya halinde",
+ "metin": "Takvimde İç Anadolu'daki pazarda yoğun bulunma dönemi 30 Kasım tarihinde bitti, ama pazı son 28 günde 7 pazar gününde Konya halinde listelendi. Bu, sezonun uzadığını göstermez: ürün depodan, seradan ya da başka bölgeden gelmiş olabilir.",
+ "gecerlilik_bas": "2026-12-21",
+ "gecerlilik_bit": "2027-02-19",
+ "kaynak_adi": "Konya Büyükşehir Belediyesi meyve-sebze hali listesi",
+ "kaynak_link": "https://www.konya.bel.tr/hal-fiyatlari",
+ "onay_tarihi": "2026-12-21",
+ "bildirimde_goster": false
+}
