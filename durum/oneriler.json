@@ -47,5 +47,12 @@
   "tarih": "2026-12-21",
   "kural": "uzadi",
   "urun_id": "pazi"
+ },
+ "cibez_yok_ege_2026": {
+  "tur": "issue",
+  "no": 24,
+  "tarih": "2026-12-22",
+  "kural": "yok",
+  "urun_id": "cibez"
  }
 }

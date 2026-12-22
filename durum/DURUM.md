@@ -1,17 +1,17 @@
 # Toplayıcı durumu
 
-Son çalışma: **2026-12-21T14:03:18+03:00** (Türkiye saati)
+Son çalışma: **2026-12-22T13:39:46+03:00** (Türkiye saati)
 
 | Kaynak | Durum | İstekler (HTTP, satır) | Üst üste hata |
 |---|---|---|---|
-| İzmir BB sebze-meyve hali | ✅ okundu | 200, 84; 204, 0 | 0 |
-| İzmir BB balık hali | ✅ okundu | 204, 0; 204, 0 | 0 |
-| Hal Kayıt Sistemi (Ticaret Bakanlığı), yalnızca ilk sayfa | ❌ okunamadı — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> | - | 1 |
+| İzmir BB sebze-meyve hali | ✅ okundu | 200, 84 | 0 |
+| İzmir BB balık hali | ✅ okundu | 204, 0; 200, 65 | 0 |
+| Hal Kayıt Sistemi (Ticaret Bakanlığı), yalnızca ilk sayfa | ✅ okundu | 200, 8 | 0 |
 | Konya BB meyve-sebze hali | ✅ okundu | 200, 86 | 0 |
-| Resmî Gazete günlük fihrist | ✅ okundu | 200, 6 | 0 |
+| Resmî Gazete günlük fihrist | ✅ okundu | 200, 7 | 0 |
 
 ## Öneriler
-- Yeni açılan: 22 (kuru_sarimsak_uzadi_ic_anadolu_2026), 23 (pazi_uzadi_ic_anadolu_2026)
-- Daha önce açılmış (yeniden açılmadı): 2
+- Yeni açılan: 24 (cibez_yok_ege_2026)
+- Daha önce açılmış (yeniden açılmadı): 4
 
 Kaynak atfı: İzmir Büyükşehir Belediyesi Açık Veri Portalı (acikveri.bizizmir.com), CC BY 4.0 lisansıyla.
