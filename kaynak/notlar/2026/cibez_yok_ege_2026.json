@@ -1,0 +1,15 @@
+{
+ "id": "cibez_yok_ege_2026",
+ "urun_id": "cibez",
+ "kapsam_turu": "bolge",
+ "kapsam_id": "ege",
+ "sinyal_turu": "hal",
+ "baslik": "Cibez bu yıl İzmir halinde henüz görünmedi",
+ "metin": "Takvimde Ege'deki pazarda yoğun bulunma dönemi 1 Aralık tarihinde başladı, ama cibez o günden bu yana (12 pazar günü) İzmir halinde listelenmedi. Bu, sezonun geciktiğini kesin göstermez: ürün semt pazarına halden geçmeden gelebilir ya da hal listesine yazılmamış olabilir.",
+ "gecerlilik_bas": "2026-12-22",
+ "gecerlilik_bit": "2027-02-20",
+ "kaynak_adi": "İzmir Büyükşehir Belediyesi Açık Veri Portalı, sebze ve meyve hal bülteni (CC BY 4.0)",
+ "kaynak_link": "https://acikveri.bizizmir.com/dataset/sebze-ve-meyve-hal-fiyatlari",
+ "onay_tarihi": "2026-12-22",
+ "bildirimde_goster": false
+}
