@@ -54,5 +54,12 @@
   "tarih": "2026-12-22",
   "kural": "yok",
   "urun_id": "cibez"
+ },
+ "bakla_erken_ic_anadolu_2027": {
+  "tur": "issue",
+  "no": 25,
+  "tarih": "2026-12-24",
+  "kural": "erken",
+  "urun_id": "bakla"
  }
 }
