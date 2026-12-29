@@ -1,14 +1,14 @@
 # Toplayıcı durumu
 
-Son çalışma: **2026-12-28T15:12:24+03:00** (Türkiye saati)
+Son çalışma: **2026-12-29T14:30:17+03:00** (Türkiye saati)
 
 | Kaynak | Durum | İstekler (HTTP, satır) | Üst üste hata |
 |---|---|---|---|
-| İzmir BB sebze-meyve hali | ✅ okundu | 200, 84; 204, 0 | 0 |
+| İzmir BB sebze-meyve hali | ✅ okundu | 200, 84 | 0 |
 | İzmir BB balık hali | ✅ okundu | 204, 0; 204, 0 | 0 |
-| Hal Kayıt Sistemi (Ticaret Bakanlığı), yalnızca ilk sayfa | ❌ okunamadı — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> | - | 2 |
+| Hal Kayıt Sistemi (Ticaret Bakanlığı), yalnızca ilk sayfa | ✅ okundu | 200, 8 | 0 |
 | Konya BB meyve-sebze hali | ✅ okundu | 200, 86 | 0 |
-| Resmî Gazete günlük fihrist | ✅ okundu | 200, 10 | 0 |
+| Resmî Gazete günlük fihrist | ✅ okundu | 200, 11 | 0 |
 
 ## Öneriler
 - Yeni açılan: yok
