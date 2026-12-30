@@ -1,6 +1,6 @@
 {
- "calisma_zamani": "2026-12-29T14:30:17+03:00",
- "bugun": "2026-12-29",
+ "calisma_zamani": "2026-12-30T14:08:38+03:00",
+ "bugun": "2026-12-30",
  "kuru": false,
  "kaynaklar": {
   "izmir_sebze_meyve": {
@@ -8,15 +8,15 @@
    "durum": "basarili",
    "istekler": [
     {
-     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-12-29",
+     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-12-30",
      "http": 200,
-     "bayt": 17971,
+     "bayt": 17973,
      "satir": 84
     }
    ],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-12-29T14:30:17+03:00",
+   "son_basarili": "2026-12-30T14:08:38+03:00",
    "eslesmeyen": []
   },
   "izmir_balik": {
@@ -24,21 +24,21 @@
    "durum": "basarili",
    "istekler": [
     {
-     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/balik/2026-12-29",
+     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/balik/2026-12-30",
      "http": 204,
      "bayt": 0,
      "satir": 0
     },
     {
-     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/balik/2026-12-28",
-     "http": 204,
-     "bayt": 0,
-     "satir": 0
+     "url": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/balik/2026-12-29",
+     "http": 200,
+     "bayt": 16324,
+     "satir": 74
     }
    ],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-12-29T14:30:17+03:00",
+   "son_basarili": "2026-12-30T14:08:38+03:00",
    "eslesmeyen": []
   },
   "hks": {
@@ -48,14 +48,14 @@
     {
      "url": "https://www.hal.gov.tr/Sayfalar/FiyatDetaylari.aspx",
      "http": 200,
-     "bayt": 64496,
-     "satir": 8,
-     "veri_tarihi": "2026-12-28"
+     "bayt": 64489,
+     "satir": 7,
+     "veri_tarihi": "2026-12-29"
     }
    ],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-12-29T14:30:17+03:00",
+   "son_basarili": "2026-12-30T14:08:38+03:00",
    "eslesmeyen": []
   },
   "konya": {
@@ -72,7 +72,7 @@
    ],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-12-29T14:30:17+03:00",
+   "son_basarili": "2026-12-30T14:08:38+03:00",
    "eslesmeyen": []
   },
   "resmi_gazete": {
@@ -80,15 +80,15 @@
    "durum": "basarili",
    "istekler": [
     {
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261229.htm",
+     "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230.htm",
      "http": 200,
-     "bayt": 10317,
-     "satir": 11
+     "bayt": 15436,
+     "satir": 22
     }
    ],
    "hata": null,
    "ardisik_hata": 0,
-   "son_basarili": "2026-12-29T14:30:17+03:00"
+   "son_basarili": "2026-12-30T14:08:38+03:00"
   }
  },
  "eslesmeyen_adlar": {},
@@ -107,6 +107,6 @@
   "suresi_doldu": [],
   "hata": []
  },
- "son_basarili_calisma": "2026-12-29T14:30:17+03:00",
- "onceki_basarili_calisma": "2026-12-28T15:12:24+03:00"
+ "son_basarili_calisma": "2026-12-30T14:08:38+03:00",
+ "onceki_basarili_calisma": "2026-12-29T14:30:17+03:00"
 }
