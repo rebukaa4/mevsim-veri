@@ -1,7 +1,13 @@
 {
- "son_calisma": "2026-12-30T14:09:07+03:00",
- "son_sonuc": "degisiklik_yok",
- "son_ayrinti": "dosya aynı (Wed, 31 Dec 2025 11:33:35 GMT)",
+ "son_calisma": "2026-12-31T14:29:06+03:00",
+ "son_sonuc": "oneri_acildi",
+ "son_ayrinti": "issue #26: 57 ürün",
  "ardisik_hata": 0,
- "dosya_degisim": "Wed, 31 Dec 2025 11:33:35 GMT"
+ "dosya_degisim": "Thu, 31 Dec 2026 10:26:24 GMT",
+ "son_oneri": {
+  "kimlik": "uretim_2025_20261231",
+  "tur": "issue",
+  "no": 26,
+  "tarih": "2026-12-31"
+ }
 }
