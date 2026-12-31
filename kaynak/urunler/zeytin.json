@@ -119,10 +119,6 @@
     "kapsam": "Sofralık ve yağlık zeytin birlikte.",
     "yillar": [
       {
-        "yil": 2020,
-        "miktar": 1316626
-      },
-      {
         "yil": 2021,
         "miktar": 1738680
       },
@@ -137,10 +133,14 @@
       {
         "yil": 2024,
         "miktar": 3750000
+      },
+      {
+        "yil": 2025,
+        "miktar": 2450000
       }
     ],
-    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 23 Aralık 2025 sürümü)",
+    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 31 Aralık 2026 sürümü)",
     "kaynak_link": "https://www.fao.org/faostat/en/#data/QCL",
-    "arastirma_tarihi": "2026-12-06"
+    "arastirma_tarihi": "2026-12-31"
   }
 }

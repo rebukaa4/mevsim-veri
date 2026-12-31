@@ -145,10 +145,6 @@
     "kapsam": "Tüm taze biberler birlikte (sivri, dolmalık, çarliston, kapya, salçalık).",
     "yillar": [
       {
-        "yil": 2020,
-        "miktar": 2636905
-      },
-      {
         "yil": 2021,
         "miktar": 3091295
       },
@@ -163,10 +159,14 @@
       {
         "yil": 2024,
         "miktar": 3428038
+      },
+      {
+        "yil": 2025,
+        "miktar": 3384500
       }
     ],
-    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 23 Aralık 2025 sürümü)",
+    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 31 Aralık 2026 sürümü)",
     "kaynak_link": "https://www.fao.org/faostat/en/#data/QCL",
-    "arastirma_tarihi": "2026-12-06"
+    "arastirma_tarihi": "2026-12-31"
   }
 }

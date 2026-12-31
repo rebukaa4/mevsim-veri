@@ -143,10 +143,6 @@
     "kapsam": null,
     "yillar": [
       {
-        "yil": 2020,
-        "miktar": 835422
-      },
-      {
         "yil": 2021,
         "miktar": 832938
       },
@@ -161,10 +157,14 @@
       {
         "yil": 2024,
         "miktar": 827004
+      },
+      {
+        "yil": 2025,
+        "miktar": 878830
       }
     ],
-    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 23 Aralık 2025 sürümü)",
+    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 31 Aralık 2026 sürümü)",
     "kaynak_link": "https://www.fao.org/faostat/en/#data/QCL",
-    "arastirma_tarihi": "2026-12-06"
+    "arastirma_tarihi": "2026-12-31"
   }
 }

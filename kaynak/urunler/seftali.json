@@ -139,10 +139,6 @@
     "kapsam": "Şeftali ve nektarin birlikte.",
     "yillar": [
       {
-        "yil": 2020,
-        "miktar": 892048
-      },
-      {
         "yil": 2021,
         "miktar": 891857
       },
@@ -157,10 +153,14 @@
       {
         "yil": 2024,
         "miktar": 1179041
+      },
+      {
+        "yil": 2025,
+        "miktar": 642300
       }
     ],
-    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 23 Aralık 2025 sürümü)",
+    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 31 Aralık 2026 sürümü)",
     "kaynak_link": "https://www.fao.org/faostat/en/#data/QCL",
-    "arastirma_tarihi": "2026-12-06"
+    "arastirma_tarihi": "2026-12-31"
   }
 }

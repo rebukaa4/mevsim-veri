@@ -137,10 +137,6 @@
     "kapsam": "Tüm erikler birlikte.",
     "yillar": [
       {
-        "yil": 2020,
-        "miktar": 329056
-      },
-      {
         "yil": 2021,
         "miktar": 332533
       },
@@ -155,10 +151,14 @@
       {
         "yil": 2024,
         "miktar": 376000
+      },
+      {
+        "yil": 2025,
+        "miktar": 227500
       }
     ],
-    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 23 Aralık 2025 sürümü)",
+    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 31 Aralık 2026 sürümü)",
     "kaynak_link": "https://www.fao.org/faostat/en/#data/QCL",
-    "arastirma_tarihi": "2026-12-06"
+    "arastirma_tarihi": "2026-12-31"
   }
 }

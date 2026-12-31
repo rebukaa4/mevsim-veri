@@ -166,10 +166,6 @@
     "kapsam": "Havuç ve şalgam birlikte.",
     "yillar": [
       {
-        "yil": 2020,
-        "miktar": 591377
-      },
-      {
         "yil": 2021,
         "miktar": 592842
       },
@@ -184,10 +180,14 @@
       {
         "yil": 2024,
         "miktar": 895209
+      },
+      {
+        "yil": 2025,
+        "miktar": 900468
       }
     ],
-    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 23 Aralık 2025 sürümü)",
+    "kaynak_adi": "FAO, FAOSTAT — Bitkisel ve hayvansal üretim (Türkiye'nin resmî bildirimi; 31 Aralık 2026 sürümü)",
     "kaynak_link": "https://www.fao.org/faostat/en/#data/QCL",
-    "arastirma_tarihi": "2026-12-06"
+    "arastirma_tarihi": "2026-12-31"
   }
 }
