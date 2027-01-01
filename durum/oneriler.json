@@ -61,5 +61,12 @@
   "tarih": "2026-12-24",
   "kural": "erken",
   "urun_id": "bakla"
+ },
+ "enginar_erken_ic_anadolu_2027": {
+  "tur": "issue",
+  "no": 27,
+  "tarih": "2027-01-01",
+  "kural": "erken",
+  "urun_id": "enginar"
  }
 }
